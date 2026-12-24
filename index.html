@@ -6,177 +6,176 @@
 <title>Lemonade</title>
 <meta name="description" content="Lemonade is a business YSWS for Hack Club: you ship a real business, we fund it.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;700&family=Inter:wght@400;500;600&family=IBM+Plex+Mono:wght@500;600&display=swap" rel="stylesheet">
 <style>
+body{margin:0;background:#FFFFFF}
 html{scroll-behavior:smooth}
+a{color:#1B1A10}
+a.nav:hover{text-decoration:underline}
+a.btn-dark:hover{background:#34321F}
+a.btn-light:hover{background:#FFFFFF}
+a.btn-yellow:hover{background:#FFE680}
+a.btn-dark:active,a.btn-light:active,a.btn-yellow:active{transform:translateY(2px)}
+button:focus-visible{outline:3px solid #1B1A10;outline-offset:3px}
 details>summary{list-style:none}
 details>summary::-webkit-details-marker{display:none}
 .plus{transition:transform .2s ease}
 details[open] .plus{transform:rotate(45deg)}
 summary:focus-visible{outline:3px solid #1B1A10;outline-offset:3px}
-a.btn-dark:active,a.btn-light:active{transform:translateY(2px)}
-body{margin:0;background:#FFFFFF}
-a{color:#1B1A10}
-a.btn-dark:hover{background:#34321F}
-a.btn-light:hover{background:#FFF6C9}
-@keyframes bob{0%,100%{transform:translateY(0)}50%{transform:translateY(-12px)}}
-@keyframes spin{from{transform:rotateY(0deg)}to{transform:rotateY(360deg)}}
-.bob{animation:bob 4.5s ease-in-out infinite;transform-style:preserve-3d}
-.bob2{animation:bob 5.5s ease-in-out -2s infinite;transform-style:preserve-3d}
-.spin{animation:spin 9s linear infinite;transform-style:preserve-3d}
-.spin2{animation:spin 13s linear infinite reverse;transform-style:preserve-3d}
-.tilt{transition:transform .25s ease}
-.tilt:hover{transform:perspective(900px) rotateX(4deg) rotateY(-6deg) translateY(-6px)}
-@media (prefers-reduced-motion: reduce){.bob,.bob2,.spin,.spin2{animation:none}.tilt{transition:none}}
 </style>
 </head>
 <body>
 <div style="font-family: 'Inter', system-ui, sans-serif; color: #1B1A10; background: #FFFFFF">
 
-<!-- Nav -->
-<div style="background: #FFD93B">
-<div style="max-width: 1120px; margin: 0 auto; padding: 20px 24px; box-sizing: border-box; display: flex; flex-wrap: wrap; gap: 16px; align-items: center; justify-content: space-between">
+<!-- Header -->
+<div style="background: #FFFFFF">
+<div style="max-width: 1120px; margin: 0 auto; padding: 14px 24px; box-sizing: border-box; display: flex; flex-wrap: wrap; gap: 12px 28px; align-items: center; justify-content: space-between">
 <div style="display: flex; align-items: center; gap: 10px">
 <svg width="36" height="36" viewBox="0 0 36 36" aria-hidden="true"><ellipse cx="18" cy="20" rx="14" ry="11" fill="#1B1A10" transform="rotate(-20 18 20)"/><ellipse cx="18" cy="20" rx="11" ry="8" fill="#FFD93B" transform="rotate(-20 18 20)"/><path d="M24 8 C28 4 33 5 34 7 C32 11 27 12 24 8 Z" fill="#2F7D4F"/></svg>
 <span style="font-family: 'Space Grotesk', sans-serif; font-weight: 700; font-size: 26px; letter-spacing: -0.5px">Lemonade</span>
 </div>
+<div style="display: flex; flex-wrap: wrap; gap: 4px 28px; align-items: center">
+<a class="nav" href="#deal" style="display: inline-flex; align-items: center; min-height: 44px; font-weight: 500; font-size: 15px; text-decoration: none">The deal</a>
+<a class="nav" href="#how" style="display: inline-flex; align-items: center; min-height: 44px; font-weight: 500; font-size: 15px; text-decoration: none">How it works</a>
+<a class="nav" href="#faq" style="display: inline-flex; align-items: center; min-height: 44px; font-weight: 500; font-size: 15px; text-decoration: none">Questions</a>
+<a class="nav" href="#sponsors" style="display: inline-flex; align-items: center; min-height: 44px; font-weight: 500; font-size: 15px; text-decoration: none">Sponsors</a>
 <a class="btn-dark" href="https://hackclub.slack.com/archives/C0CTV23KQL9" style="display: inline-flex; align-items: center; min-height: 44px; padding: 0 20px; box-sizing: border-box; background: #1B1A10; color: #FFD93B; border-radius: 999px; font-weight: 600; font-size: 15px; text-decoration: none">Join #lemonade</a>
 </div>
 </div>
+</div>
+
+<!-- Storefront awning -->
+<div style="background: #FFF6C9">
+<div style="height: 40px; box-shadow: inset 0 4px 0 #1B1A10; background: repeating-linear-gradient(90deg, #FFD93B 0, #FFD93B 48px, #FFFFFF 48px, #FFFFFF 96px)"></div>
+<div style="height: 24px; background: radial-gradient(circle 24px at 24px 0, #FFD93B 0, #FFD93B 23px, transparent 24px) 0 0 / 96px 24px repeat-x, radial-gradient(circle 24px at 72px 0, #FFFFFF 0, #FFFFFF 23px, transparent 24px) 0 0 / 96px 24px repeat-x"></div>
+</div>
 
 <!-- Hero -->
-<div style="background: #FFD93B">
-<div style="max-width: 1120px; margin: 0 auto; padding: 56px 24px 88px; box-sizing: border-box; display: flex; flex-wrap: wrap; gap: 40px; align-items: center">
-
-<div style="flex: 1 1 480px; display: flex; flex-direction: column; gap: 28px">
-<div style="align-self: flex-start; padding: 6px 14px; border: 2px solid #1B1A10; border-radius: 999px; font-weight: 600; font-size: 14px">A YSWS draft for Hack Club &middot; You ship, we ship</div>
-<h1 style="margin: 0; font-family: 'Space Grotesk', sans-serif; font-weight: 700; font-size: clamp(42px, 6.4vw, 78px); line-height: 1.04; letter-spacing: -2px; text-shadow: 1px 1px 0 #B88A00, 2px 2px 0 #B88A00, 3px 3px 0 #B88A00, 4px 4px 0 #B88A00, 5px 5px 0 #B88A00, 6px 6px 0 #B88A00">Start a business. We'll fund it.</h1>
+<div style="background: #FFF6C9">
+<div style="max-width: 1120px; margin: 0 auto; padding: 40px 24px 80px; box-sizing: border-box; display: flex; flex-wrap: wrap; gap: 40px; align-items: center">
+<div style="flex: 1 1 480px; display: flex; flex-direction: column; gap: 24px">
+<div style="align-self: flex-start; padding: 6px 14px; border: 2px solid #1B1A10; border-radius: 999px; background: #FFFFFF; font-family: 'IBM Plex Mono', monospace; font-weight: 600; font-size: 13px; letter-spacing: 0.5px">YSWS DRAFT FOR HACK CLUB &middot; YOU SHIP, WE SHIP</div>
+<h1 style="margin: 0; font-family: 'Space Grotesk', sans-serif; font-weight: 700; font-size: clamp(40px, 5.6vw, 68px); line-height: 1.05; letter-spacing: -1.5px">Start a business. We'll fund it.</h1>
 <p style="margin: 0; font-size: 20px; line-height: 1.5; max-width: 560px; color: #3F3A12">Lemonade is for teens building something real. Ship a working product or site with your first actual customers, and get backed to grow it. Like a lemonade stand, but real.</p>
 <div style="display: flex; flex-wrap: wrap; gap: 14px; align-items: center">
-<a class="btn-dark" href="https://hackclub.slack.com/archives/C0CTV23KQL9" style="display: inline-flex; align-items: center; min-height: 52px; padding: 0 28px; box-sizing: border-box; background: #1B1A10; color: #FFD93B; border-radius: 999px; font-weight: 600; font-size: 17px; text-decoration: none; box-shadow: 4px 4px 0 #B88A00">Join #lemonade on Slack</a>
+<a class="btn-dark" href="https://hackclub.slack.com/archives/C0CTV23KQL9" style="display: inline-flex; align-items: center; min-height: 52px; padding: 0 28px; box-sizing: border-box; background: #1B1A10; color: #FFD93B; border-radius: 999px; font-weight: 600; font-size: 17px; text-decoration: none">Join #lemonade on Slack</a>
 <a class="btn-light" href="#sponsors" style="display: inline-flex; align-items: center; min-height: 52px; padding: 0 28px; box-sizing: border-box; background: transparent; color: #1B1A10; border: 2px solid #1B1A10; border-radius: 999px; font-weight: 600; font-size: 17px; text-decoration: none">Sponsor Lemonade</a>
 </div>
 <p style="margin: 0; font-size: 15px; font-weight: 600; color: #3F3A12">We launch at 100 members. The RSVP form opens then.</p>
 </div>
-
-<!-- 3D stage (decorative) -->
-<div style="flex: 1 1 400px; display: flex; justify-content: center">
-<div aria-hidden="true" id="stage" style="position: relative; width: 100%; max-width: 480px; height: 460px; border-radius: 32px; overflow: hidden; perspective: 1000px; background: radial-gradient(circle at 50% 38%, #4A4318 0%, #1B1A10 68%); box-shadow: 0 30px 60px rgba(27,26,16,0.35)">
-<div style="position: absolute; left: 0; top: 0; right: 0; bottom: 0; transform-style: preserve-3d; transform: rotateX(var(--rx, -6deg)) rotateY(var(--ry, 10deg)); transition: transform 0.12s ease-out">
-
-<!-- floor grid -->
-<div style="position: absolute; left: -70%; right: -70%; bottom: -30px; height: 380px; transform-origin: 50% 100%; transform: translateZ(-60px) rotateX(80deg); background-image: linear-gradient(rgba(255,217,59,0.35) 1px, transparent 1px), linear-gradient(90deg, rgba(255,217,59,0.35) 1px, transparent 1px); background-size: 44px 44px; -webkit-mask-image: linear-gradient(to top, #000 10%, transparent 92%); mask-image: linear-gradient(to top, #000 10%, transparent 92%)"></div>
-
-<!-- glow -->
-<div style="position: absolute; left: 50%; top: 50%; width: 380px; height: 380px; margin: -200px 0 0 -190px; border-radius: 50%; background: radial-gradient(circle, rgba(255,217,59,0.38), rgba(255,217,59,0) 65%); transform: translateZ(-40px)"></div>
-
-<!-- shadow -->
-<div style="position: absolute; left: 50%; bottom: 70px; width: 250px; height: 30px; margin-left: -125px; border-radius: 50%; background: rgba(0,0,0,0.55); filter: blur(12px); transform: translateZ(-30px)"></div>
-
-<!-- lemon -->
-<div style="position: absolute; left: 50%; top: 50%; width: 300px; height: 240px; margin: -112px 0 0 -150px; transform-style: preserve-3d; transform: translateZ(0)">
-<div class="bob" id="lemon" style="position: absolute; left: 0; top: 0; width: 300px; height: 240px; cursor: pointer; scale: 1; transition: scale 0.3s cubic-bezier(0.3, 1.8, 0.5, 1)">
-<svg viewBox="0 0 300 240" width="300" height="240" style="display: block; overflow: visible">
-<defs>
-<radialGradient id="lemBody" cx="36%" cy="30%" r="78%"><stop offset="0" stop-color="#FFF3A0"/><stop offset="0.45" stop-color="#FFD93B"/><stop offset="1" stop-color="#D9A400"/></radialGradient>
-<radialGradient id="lemShade" cx="72%" cy="82%" r="60%"><stop offset="0" stop-color="#8A5A00" stop-opacity="0.4"/><stop offset="1" stop-color="#8A5A00" stop-opacity="0"/></radialGradient>
-</defs>
-<path d="M18 122 C22 116 32 112 40 106 C60 60 110 30 150 30 C200 30 250 62 262 104 C268 110 278 114 284 120 C278 126 268 130 262 136 C250 178 200 210 150 210 C110 210 60 180 40 134 C32 130 22 128 18 122 Z" fill="url(#lemBody)"/>
-<path d="M18 122 C22 116 32 112 40 106 C60 60 110 30 150 30 C200 30 250 62 262 104 C268 110 278 114 284 120 C278 126 268 130 262 136 C250 178 200 210 150 210 C110 210 60 180 40 134 C32 130 22 128 18 122 Z" fill="url(#lemShade)"/>
-<ellipse cx="112" cy="76" rx="46" ry="19" fill="#FFFFFF" opacity="0.38" transform="rotate(-26 112 76)"/>
-<g fill="#C79500" opacity="0.4"><circle cx="150" cy="120" r="2"/><circle cx="188" cy="94" r="2"/><circle cx="206" cy="150" r="2"/><circle cx="126" cy="154" r="2"/><circle cx="92" cy="118" r="2"/><circle cx="170" cy="176" r="2"/><circle cx="224" cy="118" r="2"/></g>
+<div style="flex: 1 1 360px; display: flex; justify-content: center">
+<svg viewBox="0 0 440 360" role="img" aria-label="A lemonade stand with a striped awning, a pitcher, two cups and a stack of coins on the counter" style="width: 100%; max-width: 460px; height: auto; display: block">
+<ellipse cx="220" cy="338" rx="190" ry="12" fill="#1B1A10" opacity="0.12"/>
+<circle cx="220" cy="176" r="152" fill="#FFE27A"/>
+<rect x="76" y="96" width="10" height="104" fill="#1B1A10"/>
+<rect x="354" y="96" width="10" height="104" fill="#1B1A10"/>
+<path d="M48 74 L70 40 H370 L392 74 Z" fill="#1B1A10"/>
+<g stroke="#1B1A10" stroke-width="3" stroke-linejoin="round">
+<rect x="60" y="74" width="40" height="52" fill="#FFD93B"/>
+<rect x="100" y="74" width="40" height="52" fill="#FFFFFF"/>
+<rect x="140" y="74" width="40" height="52" fill="#FFD93B"/>
+<rect x="180" y="74" width="40" height="52" fill="#FFFFFF"/>
+<rect x="220" y="74" width="40" height="52" fill="#FFD93B"/>
+<rect x="260" y="74" width="40" height="52" fill="#FFFFFF"/>
+<rect x="300" y="74" width="40" height="52" fill="#FFD93B"/>
+<rect x="340" y="74" width="40" height="52" fill="#FFFFFF"/>
+<path d="M60 126 a20 20 0 0 0 40 0 Z" fill="#FFD93B"/>
+<path d="M100 126 a20 20 0 0 0 40 0 Z" fill="#FFFFFF"/>
+<path d="M140 126 a20 20 0 0 0 40 0 Z" fill="#FFD93B"/>
+<path d="M180 126 a20 20 0 0 0 40 0 Z" fill="#FFFFFF"/>
+<path d="M220 126 a20 20 0 0 0 40 0 Z" fill="#FFD93B"/>
+<path d="M260 126 a20 20 0 0 0 40 0 Z" fill="#FFFFFF"/>
+<path d="M300 126 a20 20 0 0 0 40 0 Z" fill="#FFD93B"/>
+<path d="M340 126 a20 20 0 0 0 40 0 Z" fill="#FFFFFF"/>
+</g>
+<rect x="56" y="198" width="328" height="16" rx="4" fill="#1B1A10"/>
+<rect x="70" y="214" width="300" height="112" fill="#FFFFFF" stroke="#1B1A10" stroke-width="3"/>
+<rect x="150" y="234" width="140" height="68" rx="6" fill="#1B1A10"/>
+<text x="220" y="262" text-anchor="middle" font-family="'Space Grotesk', sans-serif" font-weight="700" font-size="20" fill="#FFD93B">LEMONADE</text>
+<text x="220" y="288" text-anchor="middle" font-family="'IBM Plex Mono', monospace" font-weight="600" font-size="13" letter-spacing="2" fill="#FFFFFF">OPEN</text>
+<rect x="106" y="150" width="38" height="48" rx="5" fill="#FFD93B" stroke="#1B1A10" stroke-width="3"/>
+<path d="M144 162 C160 162 160 184 144 184" fill="none" stroke="#1B1A10" stroke-width="3"/>
+<ellipse cx="190" cy="187" rx="14" ry="11" fill="#FFD93B" stroke="#1B1A10" stroke-width="3"/>
+<path d="M196 177 q8 -8 14 -4 q-4 8 -14 4 Z" fill="#2F7D4F"/>
+<path d="M252 164 L257 198 H281 L286 164 Z" fill="#FFFFFF"/>
+<path d="M255.2 176 L258.5 196.5 H279.5 L282.8 176 Z" fill="#FFD93B"/>
+<path d="M252 164 L257 198 H281 L286 164 Z" fill="none" stroke="#1B1A10" stroke-width="3" stroke-linejoin="round"/>
+<path d="M292 164 L297 198 H321 L326 164 Z" fill="#FFFFFF"/>
+<path d="M295.2 176 L298.5 196.5 H319.5 L322.8 176 Z" fill="#FFD93B"/>
+<path d="M292 164 L297 198 H321 L326 164 Z" fill="none" stroke="#1B1A10" stroke-width="3" stroke-linejoin="round"/>
+<g stroke="#1B1A10" stroke-width="3">
+<rect x="338" y="190" width="28" height="8" fill="#F2BE00"/>
+<ellipse cx="352" cy="190" rx="14" ry="4.5" fill="#FFD93B"/>
+<rect x="338" y="182" width="28" height="8" fill="#F2BE00"/>
+<ellipse cx="352" cy="182" rx="14" ry="4.5" fill="#FFD93B"/>
+<rect x="338" y="174" width="28" height="8" fill="#F2BE00"/>
+<ellipse cx="352" cy="174" rx="14" ry="4.5" fill="#FFD93B"/>
+</g>
 </svg>
-<div style="position: absolute; left: 150px; top: -34px; width: 110px; height: 70px; transform: translateZ(28px)">
-<svg viewBox="0 0 110 70" width="110" height="70" style="display: block; overflow: visible"><path d="M4 62 C8 22 50 2 106 8 C100 50 60 72 4 62 Z" fill="#2F7D4F"/><path d="M8 60 C40 40 70 24 102 10" fill="none" stroke="#1F5A38" stroke-width="2" stroke-linecap="round"/></svg>
 </div>
 </div>
 </div>
 
-<!-- coin (spinning) -->
-<div style="position: absolute; left: 5%; bottom: 14%; width: 104px; height: 104px; transform-style: preserve-3d; transform: translateZ(60px)">
-<div class="bob" style="position: absolute; left: 0; top: 0; width: 104px; height: 104px">
-<div id="coin" style="position: absolute; left: 0; top: 0; width: 104px; height: 104px; cursor: pointer; transform-style: preserve-3d; transform: rotateY(0deg); transition: transform 0.9s cubic-bezier(0.2, 0.8, 0.2, 1)">
-<div class="spin2" style="position: absolute; left: 0; top: 0; width: 104px; height: 104px">
-<div style="position: absolute; left: 0; top: 0; right: 0; bottom: 0; border-radius: 50%; background: #C99A0B; transform: translateZ(-4px)"></div>
-<div style="position: absolute; left: 0; top: 0; right: 0; bottom: 0; border-radius: 50%; background: #C99A0B; transform: translateZ(-3px)"></div>
-<div style="position: absolute; left: 0; top: 0; right: 0; bottom: 0; border-radius: 50%; background: #C99A0B; transform: translateZ(-2px)"></div>
-<div style="position: absolute; left: 0; top: 0; right: 0; bottom: 0; border-radius: 50%; background: #C99A0B; transform: translateZ(-1px)"></div>
-<div style="position: absolute; left: 0; top: 0; right: 0; bottom: 0; border-radius: 50%; background: #C99A0B; transform: translateZ(0px)"></div>
-<div style="position: absolute; left: 0; top: 0; right: 0; bottom: 0; border-radius: 50%; background: #C99A0B; transform: translateZ(1px)"></div>
-<div style="position: absolute; left: 0; top: 0; right: 0; bottom: 0; border-radius: 50%; background: #C99A0B; transform: translateZ(2px)"></div>
-<div style="position: absolute; left: 0; top: 0; right: 0; bottom: 0; border-radius: 50%; background: #C99A0B; transform: translateZ(3px)"></div>
-<div style="position: absolute; left: 0; top: 0; right: 0; bottom: 0; border-radius: 50%; background: #C99A0B; transform: translateZ(4px)"></div>
-<div style="position: absolute; left: 0; top: 0; right: 0; bottom: 0; box-sizing: border-box; border-radius: 50%; display: flex; align-items: center; justify-content: center; font-family: 'Space Grotesk', sans-serif; font-weight: 700; font-size: 54px; color: #7A5600; background: radial-gradient(circle at 35% 30%, #FFE680, #F2B800 60%, #C99200); box-shadow: inset 0 0 0 6px #C99200, inset 0 0 0 8px #FFE680; transform: translateZ(5px); backface-visibility: hidden">L</div>
-<div style="position: absolute; left: 0; top: 0; right: 0; bottom: 0; box-sizing: border-box; border-radius: 50%; display: flex; align-items: center; justify-content: center; font-family: 'Space Grotesk', sans-serif; font-weight: 700; font-size: 54px; color: #7A5600; background: radial-gradient(circle at 35% 30%, #FFE680, #F2B800 60%, #C99200); box-shadow: inset 0 0 0 6px #C99200, inset 0 0 0 8px #FFE680; transform: translateZ(-5px) rotateY(180deg); backface-visibility: hidden">L</div>
-</div>
-</div>
-</div>
-</div>
-
-</div>
-</div>
-</div>
-
-</div>
-</div>
-
-<!-- You ship / We ship -->
-<div style="background: #FFFFFF">
+<!-- The deal: term sheet -->
+<div id="deal" style="background: #FFFFFF">
 <div style="max-width: 1120px; margin: 0 auto; padding: 80px 24px; box-sizing: border-box; display: flex; flex-direction: column; gap: 40px">
-<h2 style="margin: 0; font-family: 'Space Grotesk', sans-serif; font-weight: 700; font-size: 44px; letter-spacing: -1px; text-shadow: 3px 3px 0 #FFD93B">The deal</h2>
-<div style="display: flex; flex-wrap: wrap; gap: 32px">
-<div class="tilt" style="flex: 1 1 360px; box-sizing: border-box; padding: 36px; border: 2px solid #1B1A10; border-radius: 24px; background: #FFFFFF; box-shadow: 10px 10px 0 #FFD93B; display: flex; flex-direction: column; gap: 16px">
-<div style="font-family: 'Space Grotesk', sans-serif; font-weight: 700; font-size: 16px; letter-spacing: 2px; color: #55513F">YOU SHIP</div>
+<h2 style="margin: 0; font-family: 'Space Grotesk', sans-serif; font-weight: 700; font-size: 44px; letter-spacing: -1px">The deal</h2>
+<div style="border: 2px solid #1B1A10; border-radius: 16px; overflow: hidden; background: #FFFFFF">
+<div style="background: #1B1A10; color: #FFD93B; padding: 12px 24px; display: flex; flex-wrap: wrap; justify-content: space-between; gap: 6px 16px; font-family: 'IBM Plex Mono', monospace; font-weight: 600; font-size: 13px; letter-spacing: 1px"><span>TERM SHEET</span><span>LEMONADE YSWS &middot; DRAFT</span></div>
+<div style="display: flex; flex-wrap: wrap">
+<div style="flex: 1 1 360px; box-sizing: border-box; padding: 36px; display: flex; flex-direction: column; gap: 16px">
+<div style="font-family: 'IBM Plex Mono', monospace; font-weight: 600; font-size: 14px; letter-spacing: 2px; color: #55513F">YOU SHIP</div>
 <div style="font-family: 'Space Grotesk', sans-serif; font-weight: 700; font-size: 32px; line-height: 1.15">A real business</div>
-<p style="margin: 0; font-size: 18px; line-height: 1.55; color: #3F3A12">A working product or site, and actual first customers. Start small with products, services or freelancing. You don't need to form a company to begin.</p>
+<div style="display: flex; gap: 12px; align-items: flex-start; font-size: 18px; line-height: 1.5; color: #3F3A12"><svg width="24" height="24" viewBox="0 0 24 24" aria-hidden="true" style="flex: none; margin-top: 1px"><circle cx="12" cy="12" r="11" fill="#FFD93B" stroke="#1B1A10" stroke-width="2"/><path d="M7 12.5 L10.5 16 L17 8.5" fill="none" stroke="#1B1A10" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg><span>A working product or site</span></div>
+<div style="display: flex; gap: 12px; align-items: flex-start; font-size: 18px; line-height: 1.5; color: #3F3A12"><svg width="24" height="24" viewBox="0 0 24 24" aria-hidden="true" style="flex: none; margin-top: 1px"><circle cx="12" cy="12" r="11" fill="#FFD93B" stroke="#1B1A10" stroke-width="2"/><path d="M7 12.5 L10.5 16 L17 8.5" fill="none" stroke="#1B1A10" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Actual first customers</span></div>
+<div style="display: flex; gap: 12px; align-items: flex-start; font-size: 18px; line-height: 1.5; color: #3F3A12"><svg width="24" height="24" viewBox="0 0 24 24" aria-hidden="true" style="flex: none; margin-top: 1px"><circle cx="12" cy="12" r="11" fill="#FFD93B" stroke="#1B1A10" stroke-width="2"/><path d="M7 12.5 L10.5 16 L17 8.5" fill="none" stroke="#1B1A10" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Start small with products, services or freelancing. No company needed to begin.</span></div>
 </div>
-<div class="tilt" style="flex: 1 1 360px; box-sizing: border-box; padding: 36px; border: 2px solid #1B1A10; background: #1B1A10; color: #FFFFFF; border-radius: 24px; box-shadow: 10px 10px 0 #FFD93B; display: flex; flex-direction: column; gap: 16px">
-<div style="font-family: 'Space Grotesk', sans-serif; font-weight: 700; font-size: 16px; letter-spacing: 2px; color: #FFD93B">WE SHIP</div>
+<div style="flex: 1 1 360px; box-sizing: border-box; padding: 36px; background: #FFF6C9; display: flex; flex-direction: column; gap: 16px">
+<div style="font-family: 'IBM Plex Mono', monospace; font-weight: 600; font-size: 14px; letter-spacing: 2px; color: #55513F">WE SHIP</div>
 <div style="font-family: 'Space Grotesk', sans-serif; font-weight: 700; font-size: 32px; line-height: 1.15">Backing to grow it</div>
-<ul style="margin: 0; padding-left: 22px; font-size: 18px; line-height: 1.7; color: #F1EFE0">
-<li>Funding to grow your business</li>
-<li>Ad credits so people find you</li>
-<li>Free tools to get set up</li>
-</ul>
-<p style="margin: 0; font-size: 15px; line-height: 1.5; color: #D9D5BA">Exact amounts are still being worked out with sponsors.</p>
+<div style="display: flex; gap: 12px; align-items: flex-start; font-size: 18px; line-height: 1.5; color: #3F3A12"><svg width="24" height="24" viewBox="0 0 24 24" aria-hidden="true" style="flex: none; margin-top: 1px"><circle cx="12" cy="12" r="11" fill="#1B1A10"/><path d="M7 12.5 L10.5 16 L17 8.5" fill="none" stroke="#FFD93B" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Funding to grow your business</span></div>
+<div style="display: flex; gap: 12px; align-items: flex-start; font-size: 18px; line-height: 1.5; color: #3F3A12"><svg width="24" height="24" viewBox="0 0 24 24" aria-hidden="true" style="flex: none; margin-top: 1px"><circle cx="12" cy="12" r="11" fill="#1B1A10"/><path d="M7 12.5 L10.5 16 L17 8.5" fill="none" stroke="#FFD93B" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Ad credits so people find you</span></div>
+<div style="display: flex; gap: 12px; align-items: flex-start; font-size: 18px; line-height: 1.5; color: #3F3A12"><svg width="24" height="24" viewBox="0 0 24 24" aria-hidden="true" style="flex: none; margin-top: 1px"><circle cx="12" cy="12" r="11" fill="#1B1A10"/><path d="M7 12.5 L10.5 16 L17 8.5" fill="none" stroke="#FFD93B" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Free tools to get set up</span></div>
+<p style="margin: 4px 0 0; font-size: 15px; line-height: 1.5; color: #55513F">Exact amounts are still being worked out with sponsors.</p>
+</div>
 </div>
 </div>
 </div>
 </div>
 
-<!-- How it works -->
-<div style="background: #FFF6C9">
+<!-- How it works: growth staircase -->
+<div id="how" style="background: #FFF6C9">
 <div style="max-width: 1120px; margin: 0 auto; padding: 80px 24px; box-sizing: border-box; display: flex; flex-direction: column; gap: 40px">
-<h2 style="margin: 0; font-family: 'Space Grotesk', sans-serif; font-weight: 700; font-size: 44px; letter-spacing: -1px; text-shadow: 3px 3px 0 #FFFFFF">How it works</h2>
-<div style="display: flex; flex-wrap: wrap; gap: 28px">
-<div class="tilt" style="flex: 1 1 220px; box-sizing: border-box; padding: 28px; background: #FFFFFF; border: 2px solid #1B1A10; border-radius: 20px; box-shadow: 6px 6px 0 #1B1A10; display: flex; flex-direction: column; gap: 10px">
-<div style="font-family: 'Space Grotesk', sans-serif; font-weight: 700; font-size: 56px; line-height: 1; color: #FFD93B; text-shadow: 1px 1px 0 #1B1A10, 2px 2px 0 #1B1A10, 3px 3px 0 #1B1A10, 4px 4px 0 #1B1A10, 5px 5px 0 #1B1A10">1</div>
-<div style="font-weight: 600; font-size: 20px; margin-top: 6px">Join</div>
+<h2 style="margin: 0; font-family: 'Space Grotesk', sans-serif; font-weight: 700; font-size: 44px; letter-spacing: -1px">How it works</h2>
+<div style="display: flex; flex-wrap: wrap; gap: 20px; align-items: flex-end">
+<div style="flex: 1 1 220px; min-height: 200px; box-sizing: border-box; padding: 24px; background: #FFFFFF; border: 2px solid #1B1A10; border-radius: 14px; display: flex; flex-direction: column; gap: 10px">
+<div style="font-family: 'IBM Plex Mono', monospace; font-weight: 600; font-size: 14px; letter-spacing: 2px; color: #55513F">STEP 01</div>
+<div style="font-family: 'Space Grotesk', sans-serif; font-weight: 700; font-size: 26px">Join</div>
 <p style="margin: 0; font-size: 16px; line-height: 1.5; color: #55513F">Hop into #lemonade and tell us what you want to build.</p>
 </div>
-<div class="tilt" style="flex: 1 1 220px; box-sizing: border-box; padding: 28px; background: #FFFFFF; border: 2px solid #1B1A10; border-radius: 20px; box-shadow: 6px 6px 0 #1B1A10; display: flex; flex-direction: column; gap: 10px">
-<div style="font-family: 'Space Grotesk', sans-serif; font-weight: 700; font-size: 56px; line-height: 1; color: #FFD93B; text-shadow: 1px 1px 0 #1B1A10, 2px 2px 0 #1B1A10, 3px 3px 0 #1B1A10, 4px 4px 0 #1B1A10, 5px 5px 0 #1B1A10">2</div>
-<div style="font-weight: 600; font-size: 20px; margin-top: 6px">Build</div>
+<div style="flex: 1 1 220px; min-height: 250px; box-sizing: border-box; padding: 24px; background: #FFFFFF; border: 2px solid #1B1A10; border-radius: 14px; display: flex; flex-direction: column; gap: 10px">
+<div style="font-family: 'IBM Plex Mono', monospace; font-weight: 600; font-size: 14px; letter-spacing: 2px; color: #55513F">STEP 02</div>
+<div style="font-family: 'Space Grotesk', sans-serif; font-weight: 700; font-size: 26px">Build</div>
 <p style="margin: 0; font-size: 16px; line-height: 1.5; color: #55513F">Start your business and make the thing people will pay for.</p>
 </div>
-<div class="tilt" style="flex: 1 1 220px; box-sizing: border-box; padding: 28px; background: #FFFFFF; border: 2px solid #1B1A10; border-radius: 20px; box-shadow: 6px 6px 0 #1B1A10; display: flex; flex-direction: column; gap: 10px">
-<div style="font-family: 'Space Grotesk', sans-serif; font-weight: 700; font-size: 56px; line-height: 1; color: #FFD93B; text-shadow: 1px 1px 0 #1B1A10, 2px 2px 0 #1B1A10, 3px 3px 0 #1B1A10, 4px 4px 0 #1B1A10, 5px 5px 0 #1B1A10">3</div>
-<div style="font-weight: 600; font-size: 20px; margin-top: 6px">Ship</div>
+<div style="flex: 1 1 220px; min-height: 300px; box-sizing: border-box; padding: 24px; background: #FFFFFF; border: 2px solid #1B1A10; border-radius: 14px; display: flex; flex-direction: column; gap: 10px">
+<div style="font-family: 'IBM Plex Mono', monospace; font-weight: 600; font-size: 14px; letter-spacing: 2px; color: #55513F">STEP 03</div>
+<div style="font-family: 'Space Grotesk', sans-serif; font-weight: 700; font-size: 26px">Ship</div>
 <p style="margin: 0; font-size: 16px; line-height: 1.5; color: #55513F">Put a working product or site live and get your first customers.</p>
 </div>
-<div class="tilt" style="flex: 1 1 220px; box-sizing: border-box; padding: 28px; background: #FFFFFF; border: 2px solid #1B1A10; border-radius: 20px; box-shadow: 6px 6px 0 #1B1A10; display: flex; flex-direction: column; gap: 10px">
-<div style="font-family: 'Space Grotesk', sans-serif; font-weight: 700; font-size: 56px; line-height: 1; color: #FFD93B; text-shadow: 1px 1px 0 #1B1A10, 2px 2px 0 #1B1A10, 3px 3px 0 #1B1A10, 4px 4px 0 #1B1A10, 5px 5px 0 #1B1A10">4</div>
-<div style="font-weight: 600; font-size: 20px; margin-top: 6px">Grow</div>
-<p style="margin: 0; font-size: 16px; line-height: 1.5; color: #55513F">Get funding, ad credits and tools to take it further.</p>
+<div style="flex: 1 1 220px; min-height: 350px; box-sizing: border-box; padding: 24px; background: #FFD93B; border: 2px solid #1B1A10; border-radius: 14px; display: flex; flex-direction: column; gap: 10px">
+<div style="font-family: 'IBM Plex Mono', monospace; font-weight: 600; font-size: 14px; letter-spacing: 2px; color: #3F3A12">STEP 04</div>
+<div style="font-family: 'Space Grotesk', sans-serif; font-weight: 700; font-size: 26px">Grow</div>
+<p style="margin: 0; font-size: 16px; line-height: 1.5; color: #3F3A12">Get funding, ad credits and tools to take it further.</p>
 </div>
 </div>
 </div>
 </div>
 
 <!-- FAQ -->
-<div style="background: #FFFFFF">
+<div id="faq" style="background: #FFFFFF">
 <div style="max-width: 1120px; margin: 0 auto; padding: 80px 24px; box-sizing: border-box; display: flex; flex-direction: column; gap: 32px">
-<h2 style="margin: 0; font-family: 'Space Grotesk', sans-serif; font-weight: 700; font-size: 44px; letter-spacing: -1px; text-shadow: 3px 3px 0 #FFD93B">Questions</h2>
+<h2 style="margin: 0; font-family: 'Space Grotesk', sans-serif; font-weight: 700; font-size: 44px; letter-spacing: -1px">Questions</h2>
 <div style="max-width: 760px; display: flex; flex-direction: column">
 <details open style="padding: 12px 0 20px; border-bottom: 2px solid #F1EFE0">
 <summary style="display: flex; align-items: center; justify-content: space-between; gap: 16px; min-height: 44px; cursor: pointer"><h3 style="margin: 0; font-size: 22px; font-weight: 600; line-height: 1.3">Can teens really run a business?</h3><span class="plus" aria-hidden="true" style="flex: none; width: 36px; height: 36px; display: inline-flex; align-items: center; justify-content: center; border: 2px solid #1B1A10; border-radius: 50%; font-size: 24px; line-height: 1; font-weight: 500">+</span></summary>
@@ -203,57 +202,30 @@ a.btn-light:hover{background:#FFF6C9}
 </div>
 
 <!-- Sponsors -->
-<div id="sponsors" style="background: #FFD93B">
+<div id="sponsors" style="background: #1B1A10; color: #FFFFFF">
 <div style="max-width: 1120px; margin: 0 auto; padding: 72px 24px; box-sizing: border-box; display: flex; flex-wrap: wrap; gap: 32px; align-items: center; justify-content: space-between">
-<div style="flex: 1 1 420px; display: flex; flex-direction: column; gap: 12px">
-<h2 style="margin: 0; font-family: 'Space Grotesk', sans-serif; font-weight: 700; font-size: 40px; letter-spacing: -1px; line-height: 1.1; text-shadow: 2px 2px 0 #B88A00, 3px 3px 0 #B88A00">Want to back teen founders?</h2>
-<p style="margin: 0; font-size: 18px; line-height: 1.55; max-width: 560px; color: #3F3A12">Lemonade is looking for sponsors: funding, ad credits, tools or credits for new businesses. Send a DM and let's talk.</p>
+<div style="flex: 1 1 420px; display: flex; flex-direction: column; gap: 16px">
+<div style="font-family: 'IBM Plex Mono', monospace; font-weight: 600; font-size: 14px; letter-spacing: 2px; color: #FFD93B">PARTNER WITH US</div>
+<h2 style="margin: 0; font-family: 'Space Grotesk', sans-serif; font-weight: 700; font-size: 40px; letter-spacing: -1px; line-height: 1.1">Want to back teen founders?</h2>
+<p style="margin: 0; font-size: 18px; line-height: 1.55; max-width: 560px; color: #D9D5BA">Lemonade is looking for sponsors to help new businesses get started. Send a DM and let's talk.</p>
+<div style="display: flex; flex-wrap: wrap; gap: 10px">
+<span style="padding: 6px 14px; border: 2px solid #FFD93B; border-radius: 999px; font-family: 'IBM Plex Mono', monospace; font-weight: 600; font-size: 13px; letter-spacing: 1px; color: #FFD93B">FUNDING</span>
+<span style="padding: 6px 14px; border: 2px solid #FFD93B; border-radius: 999px; font-family: 'IBM Plex Mono', monospace; font-weight: 600; font-size: 13px; letter-spacing: 1px; color: #FFD93B">AD CREDITS</span>
+<span style="padding: 6px 14px; border: 2px solid #FFD93B; border-radius: 999px; font-family: 'IBM Plex Mono', monospace; font-weight: 600; font-size: 13px; letter-spacing: 1px; color: #FFD93B">TOOLS &amp; CREDITS</span>
 </div>
-<a class="btn-dark" href="https://hackclub.slack.com/team/U0B4TE3MN1G" style="display: inline-flex; align-items: center; min-height: 52px; padding: 0 28px; box-sizing: border-box; background: #1B1A10; color: #FFD93B; border-radius: 999px; font-weight: 600; font-size: 17px; text-decoration: none; box-shadow: 4px 4px 0 #B88A00">DM Senvor on Slack</a>
+</div>
+<a class="btn-yellow" href="https://hackclub.slack.com/team/U0B4TE3MN1G" style="display: inline-flex; align-items: center; min-height: 52px; padding: 0 28px; box-sizing: border-box; background: #FFD93B; color: #1B1A10; border-radius: 999px; font-weight: 600; font-size: 17px; text-decoration: none">DM Senvor on Slack</a>
 </div>
 </div>
 
 <!-- Footer -->
-<div style="background: #1B1A10; color: #D9D5BA">
-<div style="max-width: 1120px; margin: 0 auto; padding: 36px 24px; box-sizing: border-box; display: flex; flex-wrap: wrap; gap: 12px; align-items: center; justify-content: space-between; font-size: 15px">
+<div style="background: #1B1A10; color: #D9D5BA; border-top: 1px solid #34321F">
+<div style="max-width: 1120px; margin: 0 auto; padding: 32px 24px; box-sizing: border-box; display: flex; flex-wrap: wrap; gap: 12px; align-items: center; justify-content: space-between; font-size: 15px">
 <span style="font-family: 'Space Grotesk', sans-serif; font-weight: 700; font-size: 20px; color: #FFD93B">Lemonade</span>
 <span>A YSWS draft for Hack Club, by Senvor. Not launched yet.</span>
 </div>
 </div>
 
 </div>
-<script>
-(function () {
-  var stage = document.getElementById('stage');
-  if (!stage) return;
-  var scene = stage.firstElementChild;
-  var reduce = window.matchMedia('(prefers-reduced-motion: reduce)');
-  stage.addEventListener('pointermove', function (e) {
-    if (reduce.matches) return;
-    var r = stage.getBoundingClientRect();
-    var px = (e.clientX - r.left) / r.width - 0.5;
-    var py = (e.clientY - r.top) / r.height - 0.5;
-    scene.style.setProperty('--rx', (-py * 16).toFixed(1) + 'deg');
-    scene.style.setProperty('--ry', (px * 26).toFixed(1) + 'deg');
-  });
-  stage.addEventListener('pointerleave', function () {
-    scene.style.removeProperty('--rx');
-    scene.style.removeProperty('--ry');
-  });
-})();
-(function () {
-  var lemon = document.getElementById('lemon');
-  if (lemon) lemon.addEventListener('click', function () {
-    lemon.style.scale = '1.14 0.86';
-    setTimeout(function () { lemon.style.scale = '1'; }, 160);
-  });
-  var coin = document.getElementById('coin');
-  var turns = 0;
-  if (coin) coin.addEventListener('click', function () {
-    turns += 720;
-    coin.style.transform = 'rotateY(' + turns + 'deg)';
-  });
-})();
-</script>
 </body>
 </html>
