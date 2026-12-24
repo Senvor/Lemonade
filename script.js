@@ -48,3 +48,15 @@ document.addEventListener('click',function(e){
 });
 render();
 })();
+
+// Header: shadow once you scroll, and highlight the section you're reading
+(function(){
+var head=document.querySelector('.site-head');
+var links=[].slice.call(document.querySelectorAll('.nav-link'));
+function onScroll(){head.classList.toggle('scrolled',window.scrollY>8);}
+window.addEventListener('scroll',onScroll,{passive:true});onScroll();
+if(!('IntersectionObserver' in window)) return;
+var byId={};links.forEach(function(a){var s=document.querySelector(a.getAttribute('href'));if(s)byId[s.id]=a;});
+var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){links.forEach(function(a){a.classList.remove('active');a.removeAttribute('aria-current');});var a=byId[e.target.id];if(a){a.classList.add('active');a.setAttribute('aria-current','true');}}});},{rootMargin:'-45% 0px -50% 0px'});
+Object.keys(byId).forEach(function(id){io.observe(document.getElementById(id));});
+})();
