@@ -1,6 +1,20 @@
+<div align="center">
+
 # Lemonade
 
-A business YSWS (You Ship, We Ship) idea for Hack Club.
+**Start a business. We'll fund it.**
+
+<img src="images/logo.svg" alt="Lemonade logo" width="96" />
+
+A business YSWS (You Ship, We Ship) idea for Hack Club: teens ship a real business, we ship funding to grow it.
+
+**[Website](https://lemonade.senvor.dev/)**
+
+<a href="https://lemonade.senvor.dev/"><img src="images/preview.png" alt="Lemonade landing page" width="800" /></a>
+
+</div>
+
+---
 
 **You ship:** a real business, with a working product or site and actual first customers.
 
