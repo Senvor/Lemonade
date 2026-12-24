@@ -16,6 +16,8 @@ A business YSWS (You Ship, We Ship) idea for Hack Club: teens ship a real busine
 
 ---
 
+## What is it?
+
 **You ship:** a real business, with a working product or site and actual first customers.
 
 **We ship:** funding to grow it, plus ad credits so people find you and free tools to get set up.
@@ -31,10 +33,38 @@ Draft. Lemonade launches once the #lemonade channel on the Hack Club Slack reach
 - Teens run the business. A parent or guardian signs the paperwork, contracts and bank stuff.
 - You don't need to form a company to start. Begin small with products or services.
 
-## Join
+## How to Join
 
 Join #lemonade on the Hack Club Slack, or DM Senvor if you want to sponsor.
 
-## This repo
+## Getting Started
 
-The landing page is a single static file, `index.html`, with no build step. Open it in a browser, or serve the repo root with GitHub Pages.
+There's nothing to build. Open `index.html` in a browser, or serve the folder:
+
+```sh
+python3 -m http.server
+```
+
+Then open http://localhost:8000.
+
+## Tech Stack
+
+- **HTML, CSS and plain JavaScript**, no framework and no build step
+- Fonts served from the repo
+- Hosted on **GitHub Pages**
+
+## Project Structure
+
+```
+Lemonade/
+├── index.html      # The landing page
+├── style.css       # All the styles
+├── script.js       # Header, nav highlight and small interactions
+├── fonts/          # Self-hosted fonts
+├── images/         # Logo, link preview and README picture
+└── CNAME           # Custom domain (lemonade.senvor.dev)
+```
+
+## License
+
+[MIT](LICENSE)
