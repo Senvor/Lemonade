@@ -147,7 +147,7 @@ function pour() {
   if (!open) return say('The sign says closed. Flip it to open the stand.');
   if (!level) return squeeze();
   const c = queue[0];
-  if (!c) return say(price > 3 ? `Nobody's biting at $${price}. Try a lower price.` : 'Nobody in line yet. Give it a second.');
+  if (!c) return say(price > 3 ? `Nobody's biting at $${price}. Try a lower price.` : 'Nobody in line yet. Give it a sec.');
   if (!c.here) return say("Hang on, they're walking over.");
   queue.shift(); level--; sold++; made += price;
   c.el.classList.add('got');
@@ -159,7 +159,7 @@ function pour() {
     { transform: 'translate(382px,326px)', opacity: 0 }], { duration: 480, easing: 'ease-in-out' });
   say(!level ? 'Jar is empty. Squeeze some more lemons.'
     : sold === 1 ? "First customer! That's how every business starts."
-    : sold === 5 ? 'Five customers. Now do it with something you made: join #lemonade.'
+    : sold === 5 ? 'Five customers! Okay, now do it for real. Come join #lemonade.'
     : sold > 5 ? `$${made} so far. You're good at this.` : 'Sold! Keep going.');
   show();
   c.here = false;
@@ -195,8 +195,13 @@ show();
 setInterval(tick, 1700);
 
 /* ---------- Idea machine ---------- */
-const WHAT = ['Stickers', 'Websites', 'Posters', 'Short videos', 'Keychains', 'Logos', 'Photo shoots', 'T-shirts', 'Simple apps', 'Menus'];
-const WHO = ['local bands', 'food stalls', 'school clubs', 'small gyms', 'bakeries', 'sports teams', 'new YouTubers', 'cafes', 'pet shops'];
+const IDEAS = [
+  ['Stickers', 'your school’s bands'], ['A website', 'a nearby bakery'], ['Match posters', 'your football team'],
+  ['Short videos', 'a local gym'], ['Name keychains', 'rare names'], ['A logo', 'your friend’s channel'],
+  ['Photo shoots', 'people’s pets'], ['Custom T-shirts', 'your school clubs'], ['A booking page', 'your barber'],
+  ['Maths tutoring', 'younger kids'], ['3D-printed stands', 'headphones'], ['Digital menus', 'food stalls'],
+  ['Revision notes', 'younger students'], ['Tote bags', 'your art']
+];
 $('press').innerHTML = `
   <path fill="${ZEST}" d="M0 440a260 260 0 0 1 520 0z"/>
   <rect x="130" y="70" width="22" height="350" class="o" fill="#FFF"/><rect x="368" y="70" width="22" height="350" class="o" fill="#FFF"/>
@@ -210,7 +215,7 @@ $('press').innerHTML = `
   <path d="M212 320h96l-11 98h-74z" fill="#FFF" />
   <g clip-path="url(#gc)"><g id="glass"><rect x="205" y="324" width="110" height="96" fill="${LEMON}"/>${slice(284, 346, 17, ZEST, '#FFF6C9', '#FFE04D')}</g></g><path class="o" d="M212 320h96l-11 98h-74z" fill="none"/>
   <rect x="96" y="414" width="328" height="26" rx="8" fill="${INK}"/>`;
-let squeezes = 0, a = 0, z = 0;
+let squeezes = 0, a = 0;
 const fillGlass = () => { $('glass').style.transform = `translateY(${72 - squeezes % 5 * 18}px)`; };
 fillGlass();
 const other = (n, last) => (last + 1 + Math.floor(Math.random() * (n - 1))) % n;
@@ -218,8 +223,8 @@ $('squeeze').onclick = $('press').onclick = () => {
   squeezes++;
   $('press').classList.add('go');
   setTimeout(() => {
-    a = other(WHAT.length, a); z = other(WHO.length, z);
-    $('what').textContent = WHAT[a]; $('who').textContent = WHO[z];
+    a = other(IDEAS.length, a);
+    $('what').textContent = IDEAS[a][0]; $('who').textContent = IDEAS[a][1];
     fillGlass(); $('press').classList.remove('go');
   }, still ? 0 : 260);
 };
@@ -230,8 +235,8 @@ const ME = ['curly', '#A9643A', '#24110C', '#FFFFFF', '#2F6FDB'];
 const win = (x, y, w, h) => `<rect x="${x}" y="${y}" width="${w}" height="${h}" rx="4" fill="${INK}"/><rect x="${x + 6}" y="${y + 6}" width="${w - 12}" height="${h - 12}" fill="#FFF"/><path fill="${LEMON}" opacity=".5" d="M${x + 6} ${y + h - 22}L${x + w - 22} ${y + 6}h16L${x + 6} ${y + h - 6}z"/>`;
 $('lot').innerHTML = `
   <circle cx="330" cy="240" r="200" fill="#FFE27A"/>
-  <path fill="#FFF" d="M-900 452H1600V520H-900z"/><path fill="${INK}" d="M-900 452H1600v4H-900z"/>
-  <g id="tree"><path d="M572 452v-150" stroke="${INK}" stroke-width="18" stroke-linecap="round"/><path d="M572 450v-148" stroke="#B96E33" stroke-width="12"/><g fill="none" stroke="${INK}" stroke-width="7"><circle cx="572" cy="240" r="66"/><circle cx="528" cy="284" r="42"/><circle cx="616" cy="284" r="42"/></g><g fill="${LEAF}"><circle cx="572" cy="240" r="66"/><circle cx="528" cy="284" r="42"/><circle cx="616" cy="284" r="42"/></g><g fill="#45A971"><circle cx="556" cy="222" r="44"/><circle cx="520" cy="276" r="26"/></g>${lemon(540, 250, .9)}${lemon(596, 230, .9, 10)}${lemon(616, 288, .9)}${lemon(572, 288, .9, 20)}</g>
+  <path fill="#FFF" d="M-3000 452H3600V520H-3000z"/><path fill="${INK}" d="M-3000 452H3600v4H-3000z"/>
+  <g id="tree"><path d="M572 452v-150" stroke="${INK}" stroke-width="18"/><path d="M572 452v-148" stroke="#B96E33" stroke-width="12"/><g fill="none" stroke="${INK}" stroke-width="7"><circle cx="572" cy="240" r="66"/><circle cx="528" cy="284" r="42"/><circle cx="616" cy="284" r="42"/></g><g fill="${LEAF}"><circle cx="572" cy="240" r="66"/><circle cx="528" cy="284" r="42"/><circle cx="616" cy="284" r="42"/></g><g fill="#45A971"><circle cx="556" cy="222" r="44"/><circle cx="520" cy="276" r="26"/></g>${lemon(540, 250, .9)}${lemon(596, 230, .9, 10)}${lemon(616, 288, .9)}${lemon(572, 288, .9, 20)}</g>
   <g class="s s1">
     ${still1(230, ME, true)}
     <path class="o" fill="#FFF" d="M290 110h200a26 26 0 0 1 26 26v92a26 26 0 0 1-26 26H330l-52 38 14-42a26 26 0 0 1-24-26v-88a26 26 0 0 1 22-26z"/>
@@ -274,9 +279,9 @@ mark(0);
 
 /* ---------- Sponsor jars ---------- */
 const JARS = [
-  ['Funding', 'Funding helps a teen grow a business that already has customers.'],
-  ['Ads', 'Ad credits put new businesses in front of people who need them.'],
-  ['Tools', 'Tools and credits get a new business set up for free.']
+  ['Funding', 'Money for someone who’s got their first customers and wants more.'],
+  ['Ads', 'Ads, so a two-week-old business can actually get found.'],
+  ['Tools', 'Tools and credits, so nobody gets stuck on setup costs.']
 ];
 $('jars').innerHTML = JARS.map(([n], i) => `<button type="button" id="jar${i}" aria-pressed="false" aria-label="${n} jar"><svg viewBox="0 0 160 200" aria-hidden="true">
   <clipPath id="jc${i}"><path d="M22 44h116v132a20 20 0 0 1-20 20H42a20 20 0 0 1-20-20z"/></clipPath>
@@ -290,7 +295,7 @@ jars.forEach((b, i) => b.onclick = () => {
   const on = b.getAttribute('aria-pressed') !== 'true';
   b.setAttribute('aria-pressed', on);
   const n = jars.filter(j => j.getAttribute('aria-pressed') === 'true').length;
-  $('jarmsg').textContent = n === 3 ? "All three full. That's the dream, so come talk to us." : on ? JARS[i][1] : 'Three jars, ready to fill.';
+  $('jarmsg').textContent = n === 3 ? "All three full! That’s the dream. Come talk to us." : on ? JARS[i][1] : 'Go on, tap one.';
 });
 
 }
@@ -304,5 +309,5 @@ window.addEventListener('scroll',onScroll,{passive:true});onScroll();
 if(!('IntersectionObserver' in window)) return;
 var byId={};links.forEach(function(a){var s=document.querySelector(a.getAttribute('href'));if(s)byId[s.id]=a;});
 var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){links.forEach(function(a){a.classList.remove('active');a.removeAttribute('aria-current');});var a=byId[e.target.id];if(a){a.classList.add('active');a.setAttribute('aria-current','true');}}});},{rootMargin:'-45% 0px -50% 0px'});
-Object.keys(byId).forEach(function(id){io.observe(document.getElementById(id));});
+document.querySelectorAll('main > section').forEach(function(s){io.observe(s);});
 })();
