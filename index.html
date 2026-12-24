@@ -2,7 +2,7 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Lemonade</title>
 <meta name="description" content="Lemonade is a business YSWS for Hack Club: you ship a real business, we fund it.">
 <link rel="icon" href="images/logo.svg" type="image/svg+xml">
@@ -13,280 +13,137 @@
 <meta property="og:url" content="https://lemonade.senvor.dev/">
 <meta property="og:image" content="https://lemonade.senvor.dev/images/og.jpg">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="theme-color" content="#FFD93B">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;700&family=Inter:wght@400;500;600&family=IBM+Plex+Mono:wght@500;600&display=swap" rel="stylesheet">
+<meta name="theme-color" content="#FFD42A">
+<link rel="preload" href="fonts/shrikhand.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
-<div class="s1">
 
-<!-- Header -->
-<header class="site-head" id="top">
-<div class="head-in">
-<a class="brand" href="#top" aria-label="Lemonade, back to top">
-<svg width="34" height="34" viewBox="0 0 36 36" aria-hidden="true"><ellipse cx="18" cy="20" rx="14" ry="11" fill="#1B1A10" transform="rotate(-20 18 20)"/><ellipse cx="18" cy="20" rx="11" ry="8" fill="#FFD93B" transform="rotate(-20 18 20)"/><path d="M24 8 C28 4 33 5 34 7 C32 11 27 12 24 8 Z" fill="#2F7D4F"/></svg>
-<span class="brand-name">Lemonade</span>
-<span class="brand-tag">YSWS draft</span>
-</a>
-<nav class="head-nav" aria-label="Sections">
-<a class="nav-link" href="#deal">The deal</a>
-<a class="nav-link" href="#how">How it works</a>
-<a class="nav-link" href="#faq">Questions</a>
-<a class="nav-link" href="#sponsors">Sponsors</a>
-</nav>
-<a class="head-cta" href="https://hackclub.slack.com/archives/C0CTV23KQL9">Join #lemonade <span aria-hidden="true">→</span></a>
-</div>
+<header class="head" id="top">
+  <a class="brand" href="#top" aria-label="Lemonade, back to top">
+    <svg width="38" height="34" viewBox="0 0 38 34" aria-hidden="true"><ellipse cx="18" cy="20" rx="16" ry="12" fill="#FFF" transform="rotate(-18 18 20)"/><ellipse cx="18" cy="20" rx="12.5" ry="9" fill="#FFC400" transform="rotate(-18 18 20)"/><path d="M24 9c3-6 9-7 13-5-1 5-7 8-13 5z" fill="#2E8B57"/></svg>
+    Lemonade
+  </a>
+  <nav aria-label="Sections">
+    <a href="#deal">The deal</a>
+    <a href="#how">How it works</a>
+    <a href="#faq">Questions</a>
+    <a href="#sponsors">Sponsors</a>
+  </nav>
+  <a class="btn small" href="https://hackclub.slack.com/archives/C0CTV23KQL9">Join #lemonade</a>
 </header>
 
-<!-- Storefront awning -->
-<div class="s9">
-<div class="s10"></div>
-<div class="s11"></div>
-</div>
+<main>
 
-<!-- Hero -->
-<div class="s12">
-<div class="s13">
-<div class="s14">
-<div class="s15">YSWS DRAFT FOR HACK CLUB &middot; YOU SHIP, WE SHIP</div>
-<h1 class="s16">Start a business. We'll fund it.</h1>
-<p class="s17">Lemonade is for teens building something real. Ship a working product or site with your first actual customers, and get backed to grow it. Like a lemonade stand, but real.</p>
-<div class="s18">
-<a class="btn-dark s19" href="https://hackclub.slack.com/archives/C0CTV23KQL9">Join #lemonade on Slack</a>
-<a class="btn-light s20" href="#sponsors">Sponsor Lemonade</a>
-</div>
-<p class="s21">We launch at 100 members. The RSVP form opens then.</p>
-</div>
+<section class="hero">
+  <svg class="town" viewBox="0 0 1600 220" preserveAspectRatio="xMidYMax slice" aria-hidden="true">
+    <path fill="#FFC814" d="M0 220V120h70V84l46-34 46 34v36h60V70h96v50h44l52-44 52 44v-18h80v-44h72v80h70V92l58-42 58 42v40h90V64h104v68h52l50-40 50 40V96h86V52h70v78h62l48-38 48 38v90z"/>
+    <g fill="#FFD94A"><path d="M96 96h18v26H96zM126 96h18v26h-18zM240 88h16v22h-16zM272 88h16v22h-16zM240 126h16v22h-16zM272 126h16v22h-16zM574 78h14v22h-14zM600 78h14v22h-14zM950 84h18v24h-18zM986 84h18v24h-18zM950 124h18v24h-18zM986 124h18v24h-18zM1336 74h14v22h-14zM1362 74h14v22h-14z"/></g>
+  </svg>
+  <div class="wrap hero-in">
+    <div class="pitch">
+      <h1><span>Start a business.</span> <span>We'll fund it.</span></h1>
+      <p>Lemonade is a Hack Club program for teens building something real. Ship a working product with your first actual customers, and we'll back you to grow it.</p>
+      <div class="row">
+        <a class="btn" href="https://hackclub.slack.com/archives/C0CTV23KQL9">Join #lemonade on Slack</a>
+        <a class="btn line" href="#sponsors">Sponsor us</a>
+      </div>
+      <p class="note">Still a draft. We launch at 100 members, and the RSVP form opens then.</p>
+    </div>
+    <svg id="scene" viewBox="-24 60 730 420" role="img" aria-label="A lemonade stand with a teenager behind the counter and customers lining up"></svg>
+  </div>
+  <div class="street">
+    <div class="wrap till">
+      <p id="msg" role="status">You have a customer. Pour them a cup.</p>
+      <div class="controls">
+        <div class="price" role="group" aria-label="Price per cup">
+          <button id="down" type="button" aria-label="Lower the price">&minus;</button>
+          <span><b id="price">$2</b> a cup</span>
+          <button id="up" type="button" aria-label="Raise the price">+</button>
+        </div>
+        <button class="btn pour" id="pour" type="button">Pour a cup</button>
+      </div>
+      <p class="tally"><b id="sold">0</b> sold <b id="made">$0</b> made</p>
+    </div>
+  </div>
+</section>
 
-<!-- The stand -->
-<div class="s22">
-<div class="s23" aria-hidden="true"></div>
-<div class="s24" aria-hidden="true"></div>
-<div class="s25" aria-hidden="true"></div>
-<svg class="stand s26" viewBox="0 0 440 360" role="img" aria-label="A lemonade stand with a striped awning, a flag, a pitcher, two cups, a sign and a stack of coins on the counter">
-<ellipse cx="220" cy="338" rx="190" ry="12" fill="#1B1A10" opacity="0.12"/>
-<g class="rays" stroke="#FFD93B" stroke-width="6" stroke-linecap="round">
-<line x1="380" y1="176" x2="396" y2="176"/>
-<line x1="358.6" y1="256" x2="372.4" y2="264"/>
-<line x1="300" y1="314.6" x2="308" y2="328.4"/>
-<line x1="220" y1="336" x2="220" y2="352"/>
-<line x1="140" y1="314.6" x2="132" y2="328.4"/>
-<line x1="81.4" y1="256" x2="67.6" y2="264"/>
-<line x1="60" y1="176" x2="44" y2="176"/>
-<line x1="81.4" y1="96" x2="67.6" y2="88"/>
-<line x1="140" y1="37.4" x2="132" y2="23.6"/>
-<line x1="300" y1="37.4" x2="308" y2="23.6"/>
-<line x1="358.6" y1="96" x2="372.4" y2="88"/>
-</g>
-<circle cx="220" cy="176" r="152" fill="#FFE27A"/>
-<path d="M22 330 L26 306 H48 L52 330 Z" fill="#F2BE00" stroke="#1B1A10" stroke-width="3" stroke-linejoin="round"/>
-<path d="M37 306 V272" fill="none" stroke="#2F7D4F" stroke-width="3" stroke-linecap="round"/>
-<ellipse cx="27" cy="286" rx="11" ry="5" transform="rotate(-30 27 286)" fill="#2F7D4F"/>
-<ellipse cx="47" cy="280" rx="11" ry="5" transform="rotate(30 47 280)" fill="#2F7D4F"/>
-<ellipse cx="37" cy="268" rx="5" ry="10" fill="#2F7D4F"/>
-<circle cx="30" cy="298" r="6" fill="#FFD93B" stroke="#1B1A10" stroke-width="2"/>
-<rect x="76" y="96" width="10" height="104" fill="#1B1A10"/>
-<rect x="354" y="96" width="10" height="104" fill="#1B1A10"/>
-<g class="awning">
-<path d="M48 74 L70 40 H370 L392 74 Z" fill="#1B1A10"/>
-<g stroke="#1B1A10" stroke-width="3" stroke-linejoin="round">
-<rect x="60" y="74" width="40" height="52" fill="#FFD93B"/>
-<rect x="100" y="74" width="40" height="52" fill="#FFFFFF"/>
-<rect x="140" y="74" width="40" height="52" fill="#FFD93B"/>
-<rect x="180" y="74" width="40" height="52" fill="#FFFFFF"/>
-<rect x="220" y="74" width="40" height="52" fill="#FFD93B"/>
-<rect x="260" y="74" width="40" height="52" fill="#FFFFFF"/>
-<rect x="300" y="74" width="40" height="52" fill="#FFD93B"/>
-<rect x="340" y="74" width="40" height="52" fill="#FFFFFF"/>
-<path d="M60 126 a20 20 0 0 0 40 0 Z" fill="#FFD93B"/>
-<path d="M100 126 a20 20 0 0 0 40 0 Z" fill="#FFFFFF"/>
-<path d="M140 126 a20 20 0 0 0 40 0 Z" fill="#FFD93B"/>
-<path d="M180 126 a20 20 0 0 0 40 0 Z" fill="#FFFFFF"/>
-<path d="M220 126 a20 20 0 0 0 40 0 Z" fill="#FFD93B"/>
-<path d="M260 126 a20 20 0 0 0 40 0 Z" fill="#FFFFFF"/>
-<path d="M300 126 a20 20 0 0 0 40 0 Z" fill="#FFD93B"/>
-<path d="M340 126 a20 20 0 0 0 40 0 Z" fill="#FFFFFF"/>
-</g>
-</g>
-<path d="M220 40 V8" fill="none" stroke="#1B1A10" stroke-width="3" stroke-linecap="round"/>
-<path class="flag" d="M221 9 L254 18 L221 27 Z" fill="#FFD93B" stroke="#1B1A10" stroke-width="2.5" stroke-linejoin="round"/>
-<rect x="56" y="198" width="328" height="16" rx="4" fill="#1B1A10"/>
-<rect x="70" y="214" width="300" height="112" fill="#FFFFFF" stroke="#1B1A10" stroke-width="3"/>
-<g id="sign" class="hot" data-act="flip">
-<rect id="signBg" x="150" y="234" width="140" height="68" rx="6" fill="#1B1A10" stroke="#1B1A10" stroke-width="3"/>
-<text id="signTitle" x="220" y="262" text-anchor="middle" font-family="'Space Grotesk', sans-serif" font-weight="700" font-size="20" fill="#FFD93B">LEMONADE</text>
-<text id="signText" x="220" y="288" text-anchor="middle" font-family="'IBM Plex Mono', monospace" font-weight="600" font-size="13" letter-spacing="2" fill="#FFFFFF">OPEN</text>
-</g>
-<g id="pitcher" class="hot" data-act="sell">
-<rect x="106" y="150" width="38" height="48" rx="5" fill="#FFD93B" stroke="#1B1A10" stroke-width="3"/>
-<path d="M144 162 C160 162 160 184 144 184" fill="none" stroke="#1B1A10" stroke-width="3"/>
-</g>
-<ellipse cx="190" cy="187" rx="14" ry="11" fill="#FFD93B" stroke="#1B1A10" stroke-width="3"/>
-<path d="M196 177 q8 -8 14 -4 q-4 8 -14 4 Z" fill="#2F7D4F"/>
-<g id="cups" class="hot s27" data-act="sell">
-<rect x="250" y="160" width="78" height="42" fill="transparent"/>
-<path d="M252 164 L257 198 H281 L286 164 Z" fill="#FFFFFF"/>
-<path d="M255.2 176 L258.5 196.5 H279.5 L282.8 176 Z" fill="#FFD93B"/>
-<path d="M252 164 L257 198 H281 L286 164 Z" fill="none" stroke="#1B1A10" stroke-width="3" stroke-linejoin="round"/>
-<path d="M292 164 L297 198 H321 L326 164 Z" fill="#FFFFFF"/>
-<path d="M295.2 176 L298.5 196.5 H319.5 L322.8 176 Z" fill="#FFD93B"/>
-<path d="M292 164 L297 198 H321 L326 164 Z" fill="none" stroke="#1B1A10" stroke-width="3" stroke-linejoin="round"/>
-</g>
-<g stroke="#1B1A10" stroke-width="3">
-<g class="s28" id="coin1"><rect x="338" y="190" width="28" height="8" fill="#F2BE00"/><ellipse cx="352" cy="190" rx="14" ry="4.5" fill="#FFD93B"/></g>
-<g class="s28" id="coin2"><rect x="338" y="182" width="28" height="8" fill="#F2BE00"/><ellipse cx="352" cy="182" rx="14" ry="4.5" fill="#FFD93B"/></g>
-<g class="s29" id="coin3"><rect x="338" y="174" width="28" height="8" fill="#F2BE00"/><ellipse cx="352" cy="174" rx="14" ry="4.5" fill="#FFD93B"/></g>
-<g class="s29" id="coin4"><rect x="338" y="166" width="28" height="8" fill="#F2BE00"/><ellipse cx="352" cy="166" rx="14" ry="4.5" fill="#FFD93B"/></g>
-<g class="s29" id="coin5"><rect x="338" y="158" width="28" height="8" fill="#F2BE00"/><ellipse cx="352" cy="158" rx="14" ry="4.5" fill="#FFD93B"/></g>
-<g class="s29" id="coin6"><rect x="338" y="150" width="28" height="8" fill="#F2BE00"/><ellipse cx="352" cy="150" rx="14" ry="4.5" fill="#FFD93B"/></g>
-</g>
-<polygon points="398,330 406,262 430,262 438,330" fill="#1B1A10"/>
-<text x="418" y="290" text-anchor="middle" font-family="'IBM Plex Mono', monospace" font-weight="600" font-size="9" fill="#FFD93B">FRESH</text>
-<text x="418" y="306" text-anchor="middle" font-family="'IBM Plex Mono', monospace" font-weight="600" font-size="9" fill="#FFFFFF">TODAY</text>
-</svg>
-<div class="s30">
-<button class="act s31" id="sellBtn" data-act="sell">Sell a cup</button>
-<button class="act s32" id="flipBtn" data-act="flip" aria-pressed="true">Sign: open</button>
-</div>
-<p class="s33" id="standMsg" aria-live="polite">Tap a cup or the pitcher to make your first sale.</p>
-<div class="s34" id="salesLine">SALES 0 &middot; COINS 2</div>
-</div>
-</div>
-</div>
+<section class="deal" id="deal">
+  <div class="half you">
+    <div class="in">
+      <h2>You ship a real business</h2>
+      <ul>
+        <li><svg viewBox="0 0 80 80" aria-hidden="true"><rect x="6" y="12" width="68" height="54" rx="7" fill="#FFD42A"/><path d="M6 26v-7a7 7 0 0 1 7-7h54a7 7 0 0 1 7 7v7z" fill="#420B28"/><circle cx="15" cy="19" r="2.6" fill="#FFF"/><circle cx="23" cy="19" r="2.6" fill="#FFF"/><path d="M14 34h24v24H14z" fill="#FFF"/><ellipse cx="26" cy="46" rx="8" ry="6" fill="#FFB800" transform="rotate(-18 26 46)"/><path d="M45 36h21v5H45zM45 45h15v4H45z" fill="#420B28"/><rect x="45" y="53" width="21" height="7" rx="3.5" fill="#E3265F"/></svg><div><h3>A working product or site</h3><p>Something people can open, order or use today.</p></div></li>
+        <li><svg viewBox="0 0 80 80" aria-hidden="true"><path d="M10 74c0-18 9-28 21-28s21 10 21 28z" fill="#E3265F"/><circle cx="31" cy="29" r="15" fill="#A9643A"/><path d="M15 29c-1-12 7-19 17-19s16 7 15 14c-9 1-15-2-20-6-2 6-6 10-12 11z" fill="#420B28"/><path d="M24 34q6 6 13 0" fill="none" stroke="#420B28" stroke-width="2.6" stroke-linecap="round"/><circle cx="60" cy="50" r="14" fill="#FFB800"/><circle cx="60" cy="50" r="10" fill="#FFD42A"/><path d="M60 43v14M64 46c-3-3-8-1-8 1 0 4 8 2 8 6 0 3-6 4-8 1" fill="none" stroke="#420B28" stroke-width="2.2" stroke-linecap="round"/></svg><div><h3>Actual first customers</h3><p>Real people using what you made.</p></div></li>
+        <li><svg viewBox="0 0 80 80" aria-hidden="true"><path d="M20 50h40l-5 24H25z" fill="#E3265F"/><path d="M42 50h18l-5 24H42z" fill="#C21A4E"/><rect x="16" y="44" width="48" height="10" rx="3" fill="#F6557F"/><path d="M40 45V22" stroke="#2E8B57" stroke-width="4" stroke-linecap="round"/><path d="M40 32C26 34 18 26 18 15c13-1 21 6 22 17z" fill="#2E8B57"/><path d="M40 26C40 14 48 6 62 7c0 13-8 20-22 19z" fill="#45A971"/></svg><div><h3>Any size to start</h3><p>Sell products, services or freelance work. You don't need a company to begin.</p></div></li>
+      </ul>
+    </div>
+  </div>
+  <div class="half we">
+    <div class="in">
+      <h2>We ship what grows it</h2>
+      <ul>
+        <li><svg viewBox="0 0 80 80" aria-hidden="true"><path d="M18 24h44v40a10 10 0 0 1-10 10H28a10 10 0 0 1-10-10z" fill="#FFF" opacity=".35"/><path d="M20 44h40v20a8 8 0 0 1-8 8H28a8 8 0 0 1-8-8z" fill="#FFB800"/><g fill="#FFD42A" stroke="#C98A00" stroke-width="1.6"><ellipse cx="31" cy="46" rx="10" ry="5"/><ellipse cx="49" cy="45" rx="10" ry="5"/><ellipse cx="40" cy="54" rx="10" ry="5"/><ellipse cx="30" cy="63" rx="9" ry="5"/><ellipse cx="50" cy="63" rx="9" ry="5"/></g><rect x="15" y="15" width="50" height="11" rx="4" fill="#FFF"/></svg><div><h3>Funding</h3><p>Money to grow the business you've started.</p></div></li>
+        <li><svg viewBox="0 0 80 80" aria-hidden="true"><path d="M22 32 58 12v52L22 46z" fill="#FFF"/><path d="M22 39h36v25L22 46z" fill="#FFC9D6"/><rect x="8" y="30" width="16" height="18" rx="5" fill="#FFD42A"/><path d="M22 48h11l5 20H27z" fill="#FFB800"/><ellipse cx="58" cy="38" rx="6" ry="26" fill="#FFD42A"/><path d="M69 26l7-5M71 38h8M69 50l7 5" stroke="#FFF" stroke-width="3.4" stroke-linecap="round"/></svg><div><h3>Ad credits</h3><p>So people who don't know you can find you.</p></div></li>
+        <li><svg viewBox="0 0 80 80" aria-hidden="true"><path d="M28 30v-8a6 6 0 0 1 6-6h12a6 6 0 0 1 6 6v8" fill="none" stroke="#FFF" stroke-width="5"/><rect x="8" y="28" width="64" height="40" rx="7" fill="#FFD42A"/><path d="M8 46h64v15a7 7 0 0 1-7 7H15a7 7 0 0 1-7-7z" fill="#FFB800"/><rect x="33" y="40" width="14" height="13" rx="3" fill="#420B28"/></svg><div><h3>Free tools</h3><p>The things you need to get set up, without paying for them.</p></div></li>
+      </ul>
+      <p class="fine">Exact amounts are still being worked out with sponsors.</p>
+    </div>
+  </div>
+</section>
 
-<!-- Bunting -->
-<div class="s35" aria-hidden="true"></div>
+<section class="how" id="how">
+  <div class="wrap how-in">
+    <div class="steps">
+      <h2>From an idea to a shop</h2>
+      <div id="steps">
+        <button type="button" aria-pressed="true"><b>Join</b><span>Hop into #lemonade and tell us what you want to build.</span></button>
+        <button type="button" aria-pressed="false"><b>Build</b><span>Start your business and make the thing people will pay for.</span></button>
+        <button type="button" aria-pressed="false"><b>Ship</b><span>Put it live and get your first customers.</span></button>
+        <button type="button" aria-pressed="false"><b>Grow</b><span>Get funding, ad credits and tools to take it further.</span></button>
+      </div>
+    </div>
+    <svg id="lot" data-stage="1" viewBox="0 0 640 500" role="img" aria-label="A corner lot that grows from an idea into a shop as you pick each step"></svg>
+  </div>
+</section>
 
-<!-- The deal: term sheet -->
-<div class="s2" id="deal">
-<div class="s36">
-<h2 class="s37">The deal</h2>
-<div class="s38">
-<div class="s39"><span>TERM SHEET</span><span>LEMONADE YSWS</span></div>
-<div class="s40">
-<div class="s41">
-<div class="s42">YOU SHIP</div>
-<div class="s43">A real business</div>
-<div class="s44"><svg class="s45" width="24" height="24" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="11" fill="#FFD93B" stroke="#1B1A10" stroke-width="2"/><path d="M7 12.5 L10.5 16 L17 8.5" fill="none" stroke="#1B1A10" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg><span>A working product or site</span></div>
-<div class="s44"><svg class="s45" width="24" height="24" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="11" fill="#FFD93B" stroke="#1B1A10" stroke-width="2"/><path d="M7 12.5 L10.5 16 L17 8.5" fill="none" stroke="#1B1A10" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Actual first customers</span></div>
-<div class="s44"><svg class="s45" width="24" height="24" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="11" fill="#FFD93B" stroke="#1B1A10" stroke-width="2"/><path d="M7 12.5 L10.5 16 L17 8.5" fill="none" stroke="#1B1A10" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Start small with products, services or freelancing. No company needed to begin.</span></div>
-</div>
-<div class="s46">
-<div class="s42">WE SHIP</div>
-<div class="s43">Backing to grow it</div>
-<div class="s44"><svg class="s45" width="24" height="24" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="11" fill="#1B1A10"/><path d="M7 12.5 L10.5 16 L17 8.5" fill="none" stroke="#FFD93B" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Funding to grow your business</span></div>
-<div class="s44"><svg class="s45" width="24" height="24" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="11" fill="#1B1A10"/><path d="M7 12.5 L10.5 16 L17 8.5" fill="none" stroke="#FFD93B" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Ad credits so people find you</span></div>
-<div class="s44"><svg class="s45" width="24" height="24" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="11" fill="#1B1A10"/><path d="M7 12.5 L10.5 16 L17 8.5" fill="none" stroke="#FFD93B" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Free tools to get set up</span></div>
-<p class="s47">Exact amounts are still being worked out with sponsors.</p>
-<div class="s48" aria-hidden="true">DRAFT</div>
-</div>
-</div>
-</div>
-</div>
-</div>
+<section class="faq" id="faq">
+  <div class="wrap faq-in">
+    <h2>Fair questions</h2>
+    <div>
+      <details open><summary>Can teens really run a business?</summary><p>Yes. A parent or guardian signs the paperwork, contracts and bank stuff, and you run the business. That will be a rule of the program.</p></details>
+      <details><summary>Do I need to form a company?</summary><p>No. You can start small by selling products or services, and form a company later if it makes sense.</p></details>
+      <details><summary>What counts as shipping?</summary><p>A working product or site with real, actual first customers.</p></details>
+      <details><summary>How does the funding work?</summary><p>We're still figuring out the details with sponsors and Hack Club HQ, including how money gets to teens. Join the channel to follow along.</p></details>
+      <details><summary>When does it launch?</summary><p>Once #lemonade reaches 100 members. Invite your friends.</p></details>
+    </div>
+  </div>
+</section>
 
-<!-- How it works: growth staircase -->
-<div class="s9" id="how">
-<div class="s49">
-<h2 class="s37">How it works</h2>
-<p class="s50" id="progressText" aria-live="polite">PROGRESS: STEP 1 OF 4 &middot; TAP A STEP TO CHANGE IT</p>
-<div class="s51">
+<section class="sponsors" id="sponsors">
+  <div class="wrap spon-in">
+    <div>
+      <h2>Help us fill the jars</h2>
+      <p>Lemonade is looking for sponsors to help new teen businesses get started. Tap a jar to see where your help goes.</p>
+      <a class="btn" href="https://hackclub.slack.com/team/U0B4TE3MN1G">DM Senvor on Slack</a>
+    </div>
+    <div class="shelf">
+      <div class="jars" id="jars"></div>
+      <p id="jarmsg" role="status">Three jars, ready to fill.</p>
+    </div>
+  </div>
+</section>
 
-<button class="card s52" id="step1" data-step="1" aria-pressed="true">
-<span class="s53"><span class="s54">STEP 01</span><svg data-tick="1" width="24" height="24" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="11" fill="#1B1A10"/><path d="M7 12.5 L10.5 16 L17 8.5" fill="none" stroke="#FFD93B" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
-<span class="s55"><svg width="28" height="28" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="#1B1A10" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 5h16v11H9l-5 4z"/></svg>Join</span>
-<span class="s56">Hop into #lemonade and tell us what you want to build.</span>
-</button>
+</main>
 
-<button class="card s57" id="step2" data-step="2" aria-pressed="false">
-<span class="s53"><span class="s54">STEP 02</span><svg class="s58" data-tick="2" width="24" height="24" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="11" fill="#1B1A10"/><path d="M7 12.5 L10.5 16 L17 8.5" fill="none" stroke="#FFD93B" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
-<span class="s55"><svg width="28" height="28" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="#1B1A10" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14.7 6.3a4 4 0 0 0-5.4 5.4L3 18l3 3 6.3-6.3a4 4 0 0 0 5.4-5.4l-2.6 2.6-2.4-.6-.6-2.4z"/></svg>Build</span>
-<span class="s56">Start your business and make the thing people will pay for.</span>
-</button>
+<footer>
+  <div class="wrap foot">
+    <h2>Got an idea? Bring it over.</h2>
+    <a class="btn sun" href="https://hackclub.slack.com/archives/C0CTV23KQL9">Join #lemonade</a>
+    <p>A YSWS draft for Hack Club, by Senvor. Not launched yet. <a href="https://github.com/Senvor/Lemonade">Code on GitHub</a></p>
+  </div>
+</footer>
 
-<button class="card s59" id="step3" data-step="3" aria-pressed="false">
-<span class="s53"><span class="s54">STEP 03</span><svg class="s58" data-tick="3" width="24" height="24" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="11" fill="#1B1A10"/><path d="M7 12.5 L10.5 16 L17 8.5" fill="none" stroke="#FFD93B" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
-<span class="s55"><svg width="28" height="28" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="#1B1A10" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 3L3 11l7 3 3 7z"/><path d="M21 3L10 14"/></svg>Ship</span>
-<span class="s56">Put a working product or site live and get your first customers.</span>
-</button>
-
-<button class="card s60" id="step4" data-step="4" aria-pressed="false">
-<span class="s53"><span class="s54">STEP 04</span><svg class="s58" data-tick="4" width="24" height="24" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="11" fill="#1B1A10"/><path d="M7 12.5 L10.5 16 L17 8.5" fill="none" stroke="#FFD93B" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
-<span class="s55"><svg width="28" height="28" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="#1B1A10" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 17l6-6 4 4 8-8"/><path d="M15 7h6v6"/></svg>Grow</span>
-<span class="s56">Get funding, ad credits and tools to take it further.</span>
-</button>
-
-</div>
-</div>
-</div>
-
-<!-- FAQ -->
-<div class="s2" id="faq">
-<div class="s61">
-<h2 class="s37">Questions</h2>
-<div class="s62">
-<div class="s63">
-<details class="s64" open>
-<summary class="s65"><h3 class="s66">Can teens really run a business?</h3><span class="plus s67" aria-hidden="true">+</span></summary>
-<p class="s68">Yes. A parent or guardian signs the paperwork, contracts and bank stuff, and you run the business. That will be a rule of the program.</p>
-</details>
-<details class="s64">
-<summary class="s65"><h3 class="s66">Do I need to form a company?</h3><span class="plus s67" aria-hidden="true">+</span></summary>
-<p class="s68">No. You can start small by selling products or services, and form a company later if it makes sense.</p>
-</details>
-<details class="s64">
-<summary class="s65"><h3 class="s66">What counts as shipping?</h3><span class="plus s67" aria-hidden="true">+</span></summary>
-<p class="s68">A working product or site with real, actual first customers.</p>
-</details>
-<details class="s64">
-<summary class="s65"><h3 class="s66">How does the funding work?</h3><span class="plus s67" aria-hidden="true">+</span></summary>
-<p class="s68">We're still figuring out the details with sponsors and Hack Club HQ, including how money gets to teens. Join the channel to follow along.</p>
-</details>
-<details class="s64">
-<summary class="s65"><h3 class="s66">When does it launch?</h3><span class="plus s67" aria-hidden="true">+</span></summary>
-<p class="s68">Once #lemonade reaches 100 members. Invite your friends.</p>
-</details>
-</div>
-<div class="s69" aria-hidden="true">
-<div class="s70">
-<div class="s71"></div>
-<div class="s72"></div>
-<div class="s73">L</div>
-<div class="s74"></div>
-<div class="s75"></div>
-</div>
-</div>
-</div>
-</div>
-</div>
-
-<!-- Sponsors -->
-<div class="s76" id="sponsors">
-<div class="s77">
-<div class="s78">
-<div class="s79">PARTNER WITH US</div>
-<h2 class="s80">Want to back teen founders?</h2>
-<p class="s81">Lemonade is looking for sponsors to help new businesses get started. Send a DM and let's talk.</p>
-<div class="s82">
-<span class="s83">FUNDING</span>
-<span class="s83">AD CREDITS</span>
-<span class="s83">TOOLS &amp; CREDITS</span>
-</div>
-</div>
-<a class="btn-yellow s84" href="https://hackclub.slack.com/team/U0B4TE3MN1G">DM Senvor on Slack</a>
-</div>
-</div>
-
-<!-- Footer -->
-<div class="s85">
-<div class="s86">
-<span class="s87">Lemonade</span>
-<span>A YSWS draft for Hack Club, by Senvor. Not launched yet.</span>
-</div>
-</div>
-
-</div>
 <script src="script.js"></script>
 </body>
 </html>
