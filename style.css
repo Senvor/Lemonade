@@ -1,0 +1,116 @@
+/* Element styles */
+.s1{font-family: 'Inter', system-ui, sans-serif;color: #1B1A10;background: #FFFFFF}
+.s2{background: #FFFFFF}
+.s3{max-width: 1120px;margin: 0 auto;padding: 14px 24px;box-sizing: border-box;display: flex;flex-wrap: wrap;gap: 12px 28px;align-items: center;justify-content: space-between}
+.s4{display: flex;align-items: center;gap: 10px}
+.s5{font-family: 'Space Grotesk', sans-serif;font-weight: 700;font-size: 26px;letter-spacing: -0.5px}
+.s6{display: flex;flex-wrap: wrap;gap: 4px 28px;align-items: center}
+.s7{display: inline-flex;align-items: center;min-height: 44px;font-weight: 500;font-size: 15px;text-decoration: none}
+.s8{display: inline-flex;align-items: center;min-height: 44px;padding: 0 20px;box-sizing: border-box;background: #1B1A10;color: #FFD93B;border-radius: 999px;font-weight: 600;font-size: 15px;text-decoration: none}
+.s9{background: #FFF6C9}
+.s10{height: 40px;box-shadow: inset 0 4px 0 #1B1A10;background: repeating-linear-gradient(90deg, #FFD93B 0, #FFD93B 48px, #FFFFFF 48px, #FFFFFF 96px)}
+.s11{height: 24px;background: radial-gradient(circle 24px at 24px 0, #FFD93B 0, #FFD93B 23px, transparent 24px) 0 0 / 96px 24px repeat-x, radial-gradient(circle 24px at 72px 0, #FFFFFF 0, #FFFFFF 23px, transparent 24px) 0 0 / 96px 24px repeat-x}
+.s12{background-color: #FFF6C9;background-image: radial-gradient(#EBD98A 1.5px, transparent 1.6px);background-size: 26px 26px}
+.s13{max-width: 1120px;margin: 0 auto;padding: 40px 24px 72px;box-sizing: border-box;display: flex;flex-wrap: wrap;gap: 40px;align-items: center}
+.s14{flex: 1 1 480px;display: flex;flex-direction: column;gap: 24px}
+.s15{align-self: flex-start;padding: 6px 14px;border: 2px solid #1B1A10;border-radius: 999px;background: #FFFFFF;font-family: 'IBM Plex Mono', monospace;font-weight: 600;font-size: 13px;letter-spacing: 0.5px}
+.s16{margin: 0;font-family: 'Space Grotesk', sans-serif;font-weight: 700;font-size: clamp(40px, 5.6vw, 68px);line-height: 1.05;letter-spacing: -1.5px}
+.s17{margin: 0;font-size: 20px;line-height: 1.5;max-width: 560px;color: #3F3A12}
+.s18{display: flex;flex-wrap: wrap;gap: 14px;align-items: center}
+.s19{display: inline-flex;align-items: center;min-height: 52px;padding: 0 28px;box-sizing: border-box;background: #1B1A10;color: #FFD93B;border-radius: 999px;font-weight: 600;font-size: 17px;text-decoration: none}
+.s20{display: inline-flex;align-items: center;min-height: 52px;padding: 0 28px;box-sizing: border-box;background: transparent;color: #1B1A10;border: 2px solid #1B1A10;border-radius: 999px;font-weight: 600;font-size: 17px;text-decoration: none}
+.s21{margin: 0;font-size: 15px;font-weight: 600;color: #3F3A12}
+.s22{flex: 1 1 360px;position: relative;display: flex;flex-direction: column;align-items: center;gap: 4px}
+.s23{position: absolute;right: -6px;top: -18px;width: 60px;height: 60px;box-sizing: border-box;border-radius: 50%;border: 6px solid #F2BE00;box-shadow: inset 0 0 0 4px #FFFBE0;background: radial-gradient(circle, #FFF6B8 0, #FFF6B8 14%, transparent 15%), repeating-conic-gradient(#FFE04D 0deg, #FFE04D 24deg, #FFF8D0 24deg, #FFF8D0 30deg)}
+.s24{position: absolute;left: 0;top: 2px;width: 24px;height: 24px;background: #1B1A10;clip-path: polygon(50% 0, 62% 38%, 100% 50%, 62% 62%, 50% 100%, 38% 62%, 0 50%, 38% 38%)}
+.s25{position: absolute;right: 18px;top: 150px;width: 14px;height: 14px;background: #1B1A10;clip-path: polygon(50% 0, 62% 38%, 100% 50%, 62% 62%, 50% 100%, 38% 62%, 0 50%, 38% 38%)}
+.s26{width: 100%;max-width: 460px;height: auto;display: block}
+.s27{transform: translateY(0px);transition: transform 0.15s ease-out}
+.s28{opacity: 1;transform: translateY(0px);transition: opacity 0.25s ease, transform 0.25s ease}
+.s29{opacity: 0;transform: translateY(-18px);transition: opacity 0.25s ease, transform 0.25s ease}
+.s30{display: flex;flex-wrap: wrap;gap: 10px;align-items: center;justify-content: center;margin-top: 8px}
+.s31{min-height: 44px;padding: 0 22px;box-sizing: border-box;background: #1B1A10;color: #FFD93B;border: 0;border-radius: 999px;font-family: inherit;font-weight: 600;font-size: 15px;cursor: pointer}
+.s32{min-height: 44px;padding: 0 22px;box-sizing: border-box;background: transparent;color: #1B1A10;border: 2px solid #1B1A10;border-radius: 999px;font-family: inherit;font-weight: 600;font-size: 15px;cursor: pointer}
+.s33{margin: 6px 0 0;min-height: 46px;max-width: 360px;text-align: center;font-size: 15px;font-weight: 600;line-height: 1.5;color: #3F3A12}
+.s34{font-family: 'IBM Plex Mono', monospace;font-weight: 600;font-size: 13px;letter-spacing: 1px;color: #55513F}
+.s35{height: 38px;border-top: 3px solid #1B1A10;background: conic-gradient(from 330deg at 24px 100%, #FFD93B 0deg, #FFD93B 60deg, transparent 60deg) 0 0 / 144px 36px repeat-x, conic-gradient(from 330deg at 72px 100%, #1B1A10 0deg, #1B1A10 60deg, transparent 60deg) 0 0 / 144px 36px repeat-x, conic-gradient(from 330deg at 120px 100%, #FFE680 0deg, #FFE680 60deg, transparent 60deg) 0 0 / 144px 36px repeat-x}
+.s36{max-width: 1120px;margin: 0 auto;padding: 64px 24px 80px;box-sizing: border-box;display: flex;flex-direction: column;gap: 40px}
+.s37{margin: 0;font-family: 'Space Grotesk', sans-serif;font-weight: 700;font-size: 44px;letter-spacing: -1px}
+.s38{border: 2px solid #1B1A10;border-radius: 16px;overflow: hidden;background: #FFFFFF}
+.s39{background: #1B1A10;color: #FFD93B;padding: 12px 24px;display: flex;flex-wrap: wrap;justify-content: space-between;gap: 6px 16px;font-family: 'IBM Plex Mono', monospace;font-weight: 600;font-size: 13px;letter-spacing: 1px}
+.s40{display: flex;flex-wrap: wrap}
+.s41{flex: 1 1 360px;box-sizing: border-box;padding: 36px;display: flex;flex-direction: column;gap: 16px}
+.s42{font-family: 'IBM Plex Mono', monospace;font-weight: 600;font-size: 14px;letter-spacing: 2px;color: #55513F}
+.s43{font-family: 'Space Grotesk', sans-serif;font-weight: 700;font-size: 32px;line-height: 1.15}
+.s44{display: flex;gap: 12px;align-items: flex-start;font-size: 18px;line-height: 1.5;color: #3F3A12}
+.s45{flex: none;margin-top: 1px}
+.s46{flex: 1 1 360px;box-sizing: border-box;padding: 36px 36px 96px;background: #FFF6C9;position: relative;display: flex;flex-direction: column;gap: 16px}
+.s47{margin: 4px 0 0;font-size: 15px;line-height: 1.5;color: #55513F}
+.s48{position: absolute;right: 28px;bottom: 28px;transform: rotate(-10deg);padding: 6px 16px;border: 3px solid #1B1A10;border-radius: 8px;font-family: 'IBM Plex Mono', monospace;font-weight: 600;font-size: 22px;letter-spacing: 4px;opacity: 0.6}
+.s49{max-width: 1120px;margin: 0 auto;padding: 80px 24px;box-sizing: border-box;display: flex;flex-direction: column;gap: 24px}
+.s50{margin: 0;font-family: 'IBM Plex Mono', monospace;font-weight: 600;font-size: 14px;letter-spacing: 1px;color: #55513F}
+.s51{display: flex;flex-wrap: wrap;gap: 20px;align-items: flex-end}
+.s52{flex: 1 1 220px;min-height: 200px;box-sizing: border-box;padding: 24px;background: #FFD93B;border: 2px solid #1B1A10;border-radius: 14px;display: flex;flex-direction: column;align-items: stretch;gap: 10px;text-align: left;cursor: pointer;font-family: inherit;color: #1B1A10;transition: background 0.2s ease, transform 0.2s ease}
+.s53{display: flex;align-items: center;justify-content: space-between;gap: 8px;min-height: 24px}
+.s54{font-family: 'IBM Plex Mono', monospace;font-weight: 600;font-size: 14px;letter-spacing: 2px;color: #3F3A12}
+.s55{display: flex;align-items: center;gap: 10px;font-family: 'Space Grotesk', sans-serif;font-weight: 700;font-size: 26px}
+.s56{display: block;font-size: 16px;line-height: 1.5;color: #3F3A12}
+.s57{flex: 1 1 220px;min-height: 250px;box-sizing: border-box;padding: 24px;background: #FFFFFF;border: 2px solid #1B1A10;border-radius: 14px;display: flex;flex-direction: column;align-items: stretch;gap: 10px;text-align: left;cursor: pointer;font-family: inherit;color: #1B1A10;transition: background 0.2s ease, transform 0.2s ease}
+.s58{display:none}
+.s59{flex: 1 1 220px;min-height: 300px;box-sizing: border-box;padding: 24px;background: #FFFFFF;border: 2px solid #1B1A10;border-radius: 14px;display: flex;flex-direction: column;align-items: stretch;gap: 10px;text-align: left;cursor: pointer;font-family: inherit;color: #1B1A10;transition: background 0.2s ease, transform 0.2s ease}
+.s60{flex: 1 1 220px;min-height: 350px;box-sizing: border-box;padding: 24px;background: #FFFFFF;border: 2px solid #1B1A10;border-radius: 14px;display: flex;flex-direction: column;align-items: stretch;gap: 10px;text-align: left;cursor: pointer;font-family: inherit;color: #1B1A10;transition: background 0.2s ease, transform 0.2s ease}
+.s61{max-width: 1120px;margin: 0 auto;padding: 80px 24px;box-sizing: border-box;display: flex;flex-direction: column;gap: 32px}
+.s62{display: flex;flex-wrap: wrap;gap: 40px;align-items: flex-start}
+.s63{flex: 1 1 520px;max-width: 760px;display: flex;flex-direction: column}
+.s64{padding: 12px 0 20px;border-bottom: 2px solid #F1EFE0}
+.s65{display: flex;align-items: center;justify-content: space-between;gap: 16px;min-height: 44px;cursor: pointer}
+.s66{margin: 0;font-size: 22px;font-weight: 600;line-height: 1.3}
+.s67{flex: none;width: 36px;height: 36px;display: inline-flex;align-items: center;justify-content: center;border: 2px solid #1B1A10;border-radius: 50%;font-size: 24px;line-height: 1;font-weight: 500}
+.s68{margin: 8px 0 0;max-width: 680px;font-size: 17px;line-height: 1.6;color: #55513F}
+.s69{flex: 1 1 240px;display: flex;justify-content: center;padding-top: 8px}
+.s70{position: relative;width: 240px;height: 240px}
+.s71{position: absolute;left: 10px;top: 10px;width: 210px;height: 210px;box-sizing: border-box;border-radius: 50%;border: 2px dashed #1B1A10}
+.s72{position: absolute;left: 30px;top: 30px;width: 170px;height: 170px;box-sizing: border-box;border-radius: 50%;border: 12px solid #F2BE00;box-shadow: inset 0 0 0 7px #FFFBE0;background: radial-gradient(circle, #FFF6B8 0, #FFF6B8 14%, transparent 15%), repeating-conic-gradient(#FFE04D 0deg, #FFE04D 24deg, #FFF8D0 24deg, #FFF8D0 30deg)}
+.s73{position: absolute;left: 0;bottom: 6px;width: 64px;height: 64px;box-sizing: border-box;border-radius: 50%;display: flex;align-items: center;justify-content: center;font-family: 'Space Grotesk', sans-serif;font-weight: 700;font-size: 30px;color: #7A5600;background: radial-gradient(circle at 35% 30%, #FFE680, #F2B800 60%, #C99200);box-shadow: inset 0 0 0 4px #C99200, inset 0 0 0 5px #FFE680;border: 2px solid #1B1A10}
+.s74{position: absolute;right: 4px;top: 0;width: 26px;height: 26px;background: #1B1A10;clip-path: polygon(50% 0, 62% 38%, 100% 50%, 62% 62%, 50% 100%, 38% 62%, 0 50%, 38% 38%)}
+.s75{position: absolute;right: 30px;bottom: 14px;width: 16px;height: 16px;background: #FFD93B;border: 2px solid #1B1A10;box-sizing: border-box;border-radius: 50%}
+.s76{background-color: #1B1A10;background-image: radial-gradient(circle at 92% 18%, rgba(255,217,59,0.10) 0, rgba(255,217,59,0.10) 110px, transparent 111px), radial-gradient(circle at 78% 112%, rgba(255,217,59,0.08) 0, rgba(255,217,59,0.08) 150px, transparent 151px);color: #FFFFFF}
+.s77{max-width: 1120px;margin: 0 auto;padding: 72px 24px;box-sizing: border-box;display: flex;flex-wrap: wrap;gap: 32px;align-items: center;justify-content: space-between}
+.s78{flex: 1 1 420px;display: flex;flex-direction: column;gap: 16px}
+.s79{font-family: 'IBM Plex Mono', monospace;font-weight: 600;font-size: 14px;letter-spacing: 2px;color: #FFD93B}
+.s80{margin: 0;font-family: 'Space Grotesk', sans-serif;font-weight: 700;font-size: 40px;letter-spacing: -1px;line-height: 1.1}
+.s81{margin: 0;font-size: 18px;line-height: 1.55;max-width: 560px;color: #D9D5BA}
+.s82{display: flex;flex-wrap: wrap;gap: 10px}
+.s83{padding: 6px 14px;border: 2px solid #FFD93B;border-radius: 999px;font-family: 'IBM Plex Mono', monospace;font-weight: 600;font-size: 13px;letter-spacing: 1px;color: #FFD93B}
+.s84{display: inline-flex;align-items: center;min-height: 52px;padding: 0 28px;box-sizing: border-box;background: #FFD93B;color: #1B1A10;border-radius: 999px;font-weight: 600;font-size: 17px;text-decoration: none}
+.s85{background: #1B1A10;color: #D9D5BA;border-top: 1px solid #34321F}
+.s86{max-width: 1120px;margin: 0 auto;padding: 32px 24px;box-sizing: border-box;display: flex;flex-wrap: wrap;gap: 12px;align-items: center;justify-content: space-between;font-size: 15px}
+.s87{font-family: 'Space Grotesk', sans-serif;font-weight: 700;font-size: 20px;color: #FFD93B}
+
+/* States, animation and motion */
+body{margin:0;background:#FFFFFF}
+html{scroll-behavior:smooth}
+a{color:#1B1A10}
+a.nav:hover{text-decoration:underline}
+a.btn-dark:hover{background:#34321F}
+a.btn-light:hover{background:#FFFFFF}
+a.btn-yellow:hover{background:#FFE680}
+a.btn-dark:active,a.btn-light:active,a.btn-yellow:active,button.act:active{transform:translateY(2px)}
+button:focus-visible{outline:3px solid #1B1A10;outline-offset:3px}
+@keyframes flutter{0%,100%{transform:rotate(-0.8deg)}50%{transform:rotate(0.8deg)}}
+@keyframes wave{0%,100%{transform:scaleX(1)}50%{transform:scaleX(0.82)}}
+@keyframes turn{to{transform:rotate(360deg)}}
+.awning{transform-box:fill-box;transform-origin:50% 0}
+.stand:hover .awning{animation:flutter .7s ease-in-out infinite}
+.flag{transform-box:fill-box;transform-origin:0 50%;animation:wave 1.6s ease-in-out infinite}
+.rays{transform-box:view-box;transform-origin:220px 176px;animation:turn 60s linear infinite}
+.hot{cursor:pointer}
+.hot:hover{filter:brightness(1.07)}
+.card:hover{transform:translateY(-3px)}
+@media (prefers-reduced-motion: reduce){.stand:hover .awning,.flag,.rays{animation:none}.card:hover{transform:none}}
+details>summary{list-style:none}
+details>summary::-webkit-details-marker{display:none}
+.plus{transition:transform .2s ease}
+details[open] .plus{transform:rotate(45deg)}
+summary:focus-visible{outline:3px solid #1B1A10;outline-offset:3px}
+[data-act]:focus-visible{outline:3px solid #1B1A10;outline-offset:3px}
