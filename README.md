@@ -24,6 +24,12 @@ A business YSWS (You Ship, We Ship) idea for Hack Club: teens ship a real busine
 
 Like a lemonade stand, but real.
 
+## Why I Built It
+
+A lot of teens I know already sell stuff or want to start something, but most Hack Club programs are about code and hardware. I wanted a YSWS where the thing you ship is a real business with real customers, and you get funding to grow it.
+
+Like a lemonade stand, but real.
+
 ## Status
 
 Draft. Lemonade launches once the #lemonade channel on the Hack Club Slack reaches 100 members. Funding amounts are still being worked out with sponsors and Hack Club HQ.
@@ -64,6 +70,13 @@ Lemonade/
 ├── images/         # Logo, link preview and README picture
 └── CNAME           # Custom domain (lemonade.senvor.dev)
 ```
+
+## What I Learned
+
+- Writing a program pitch: rules, how it works, and a FAQ that answers questions before people ask
+- Laying out the deal like a term sheet so it's clear at a glance
+- Making a small playable lemonade stand in plain JavaScript
+- Setting up a custom domain on GitHub Pages
 
 ## License
 
