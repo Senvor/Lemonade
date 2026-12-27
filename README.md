@@ -36,6 +36,7 @@ Draft. Lemonade launches once the #lemonade channel on the Hack Club Slack reach
 
 ## Rules (so far)
 
+- Sell anything, but code your site or product yourself and track your hours.
 - Teens run the business. A parent or guardian signs the paperwork, contracts and bank stuff.
 - You don't need to form a company to start. Begin small with products or services.
 
