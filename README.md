@@ -30,8 +30,6 @@ Like a Lemonade Stand, but real. It's still a Draft. Lemonade launches once the 
 
 A lot of teens I know already sell stuff or want to start something, but most Hack Club programs are about code and hardware. I wanted a YSWS where the thing you ship is a real business with real customers, and you get funding to grow it.
 
-Like a lemonade stand, but real.
-
 ## Features
 
 - **The deal as a term sheet**: what you ship and what we ship, side by side, so it's clear at a glance.
