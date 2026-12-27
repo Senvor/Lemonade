@@ -109,10 +109,6 @@ Lemonade/
 - Making a small playable lemonade stand in plain JavaScript
 - Setting up a custom domain on GitHub Pages
 
-## AI Usage
-
-<!-- TODO: one or two lines on how you used AI here -->
-
 ## License
 
 This project is licensed under the [MIT License](LICENSE). You're free to use, modify, and share it, as long as the original copyright notice is kept.
