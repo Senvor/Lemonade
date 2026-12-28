@@ -24,7 +24,7 @@ Lemonade is a YSWS idea I posted in the Hack Club Slack, and this repo is its la
 
 **We ship:** funding to grow it, plus ad credits so people find you and free tools to get set up.
 
-Like a Lemonade Stand, but real. It's still a Draft. Lemonade launches once the #lemonade channel on the Hack Club Slack reaches 100 members, and the funding amounts are still being worked out with sponsors and Hack Club HQ.
+Like a Lemonade Stand, but real. It's still a draft. Lemonade launches once the #lemonade channel on the Hack Club Slack reaches 100 members, and the funding amounts are still being worked out with sponsors and Hack Club HQ.
 
 ## Why I Built It
 
