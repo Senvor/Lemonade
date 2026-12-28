@@ -20,11 +20,11 @@ A business YSWS (You Ship, We Ship) idea for Hack Club: teens ship a real busine
 
 Lemonade is a YSWS idea I posted in the Hack Club Slack, and this repo is its landing page. The deal is simple.
 
-**You ship:** a real Business, with a working product or site and actual first customers.
+**You ship:** a real business, with a working product or site and actual first customers.
 
 **We ship:** funding to grow it, plus ad credits so people find you and free tools to get set up.
 
-Like a Lemonade Stand, but real. It's still a Draft. Lemonade launches once the #lemonade channel on the Hack Club Slack reaches 100 members, and the funding amounts are still being worked out with sponsors and Hack Club HQ.
+Like a lemonade stand, but real. It's still a draft. Lemonade launches once the #lemonade channel on the Hack Club Slack reaches 100 members, and the funding amounts are still being worked out with sponsors and Hack Club HQ.
 
 ## Why I Built It
 
@@ -93,7 +93,7 @@ Then open http://localhost:8000.
 Lemonade/
 ├── index.html      # the landing page
 ├── style.css       # all the styles
-├── script.js       # header, nav highlight and small interactions
+├── script.js       # header, nav highlight, the lemonade stand and the other small games
 ├── fonts/          # self-hosted fonts
 ├── images/         # logo, link preview and README picture
 ├── CNAME           # custom domain (lemonade.senvor.dev)
